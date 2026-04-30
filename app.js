@@ -13,10 +13,10 @@ import mariadb from "mariadb";
 // });
 
 const pool = mysql.createPool({
-  host: "127.0.0.1",
-  user: "recording",
-  database: "recording",
-  password: "recording",
+  host: "",
+  user: "",
+  database: "",
+  password: "",
 });
 
 // const pool = mariadb.createPool({
@@ -56,7 +56,7 @@ const pool = mysql.createPool({
 // });
 
 const client = new AssemblyAI({
-  apiKey: "ee2a5a6af0114ffd94c74e8c584241a2",
+  apiKey: "",
 });
 // 19147367124
 const audioUrls = [
@@ -201,40 +201,40 @@ const transcriptAudio = function (AudioUrl, AudioLang = null) {
       };
       let transcript = await client.transcripts.transcribe(params);
 
-      // const questions = [
-      //   {
-      //     question: "Summarize the conversation.",
-      //     answer_format: "short sentence"
-      //   },
-      //   {
-      //     question: "Is the agent impersonating or directly identifying himself/herself calling from any popular U.S. brand.",
-      //     context: "Popular U.S. brands from Airlines, Software/IT companies, Reservation/Booking companies etc",
-      //     answer_format: "yes/no",
-      //   },
-      //   {
-      //     question: "Is the agent asking for payment, bank or card details.",
-      //     answer_options: ['yes', 'no', 'not sure']
-      //   },
-      //   {
-      //     question: "Is the agent asking for the access of customer's Computer/PC/Laptop.",
-      //     answer_options: ['yes', 'no', 'not sure']
-      //   },
-      //   {
-      //     question: "Is there anything illegal or abuse or scam in the conversation.",
-      //     answer_format: "yes/no"
-      //   },
-      // ];
-      // const prompt =
-      //   "check if the agent is trying to scam in this transcription.";
+      const questions = [
+        {
+          question: "Summarize the conversation.",
+          answer_format: "short sentence"
+        },
+        {
+          question: "Is the agent impersonating or directly identifying himself/herself calling from any popular U.S. brand.",
+          context: "Popular U.S. brands from Airlines, Software/IT companies, Reservation/Booking companies etc",
+          answer_format: "yes/no",
+        },
+        {
+          question: "Is the agent asking for payment, bank or card details.",
+          answer_options: ['yes', 'no', 'not sure']
+        },
+        {
+          question: "Is the agent asking for the access of customer's Computer/PC/Laptop.",
+          answer_options: ['yes', 'no', 'not sure']
+        },
+        {
+          question: "Is there anything illegal or abuse or scam in the conversation.",
+          answer_format: "yes/no"
+        },
+      ];
+      const prompt =
+        "check if the agent is trying to scam in this transcription.";
 
-      // const { response } = await client.lemur.task({
-      //   transcript_ids: [transcript.id],
-      //   questions: questions,
-      //   final_model: 'anthropic/claude-instant-1-2',
-      //   // context: 'Specific context of the conversation',  // This provides additional background to the model
-      //   answer_format: 'concise'
+      const { response } = await client.lemur.task({
+        transcript_ids: [transcript.id],
+        questions: questions,
+        final_model: 'anthropic/claude-instant-1-2',
+        // context: 'Specific context of the conversation',  // This provides additional background to the model
+        answer_format: 'concise'
         
-      // });
+      });
       if (transcript.status === "error") {
         reject("somthing went wrong.");
       } else {
@@ -260,16 +260,16 @@ audioUrls.forEach((audio) => {
         .then(function (response) {
           // console.log(response.data);
           if (response) {
-            // var query = `INSERT INTO recording_transcription_temp (recording_id, transcription_text, summarize_text,is_error, summarize_text_error) VALUES ("${response.id}", "${response.data.text}", "${response.summary}","0", "0")`;
-            // // console.log(query);
+            var query = `INSERT INTO recording_transcription_temp (recording_id, transcription_text, summarize_text,is_error, summarize_text_error) VALUES ("${response.id}", "${response.data.text}", "${response.summary}","0", "0")`;
+            // console.log(query);
 
-            // pool.query(query, function (error, result, fields) {
-            //   if (error) {
-            //     console.log(error);
-            //   } else {
-            //     console.log(result, "1");
-            //   }
-            // });
+            pool.query(query, function (error, result, fields) {
+              if (error) {
+                console.log(error);
+              } else {
+                console.log(result, "1");
+              }
+            });
             console.log("\n-ID of RECORDING:----------------\n");
             console.log(response.id);
             // console.log("\n-Text :----------------\n");
@@ -289,15 +289,15 @@ audioUrls.forEach((audio) => {
         })
         .catch(function (err) {
           console.log("ERROR REJECT", err);
-          // var query = `INSERT INTO recording_transcription_temp (is_error, summarize_text_error) VALUES (1, 1)`;
-          // console.log(query);
-          // pool.query(query, function (error, result, fields) {
-          //   if (error) {
-          //     console.log(error);
-          //   } else {
-          //     console.log(result);
-          //   }
-          // });
+          var query = `INSERT INTO recording_transcription_temp (is_error, summarize_text_error) VALUES (1, 1)`;
+          console.log(query);
+          pool.query(query, function (error, result, fields) {
+            if (error) {
+              console.log(error);
+            } else {
+              console.log(result);
+            }
+          });
         });
     })
     .catch(function (err) {
