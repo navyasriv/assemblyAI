@@ -1,0 +1,5206 @@
+-ID of RECORDING:----------------
+
+145525_61423848151_14539_121083
+
+-Utterances:----------------
+
+Speaker A: Leave a message.
+Speaker B: Hi Linda, my name is Dawson calling you from Civeti Mover. Just a courtesy follow regarding your move. Please give us a call back. Thank you. Have a good day. Bye.
+Speaker A: That 07:00 a.m. to nine is fine with you? Yes, 10:00 a.m. to 02:00 p.m. is also available and positive between ten years to two years. And I was just thinking everything in writing. Everything between X. Yeah, no worries. Just reply back. Just reply back to the email or text message. Yes and yes. In the confirmation email. Right. One morning because the call out is $65 when you do confirmation regarding the date of the design or income. Okay. And that time in the booking confirmation email. Okay. All the payment details will be mentioned so whatever suits you the best you can. Okay. Just make sure once the payment will be done from your wife it's the same sort and can just reply back to the page. We can update that. Yes. So for now it's on both and I'm all by no worries tomorrow. No worries. And if any query will be there, you can leave us at any time. You can ask for me. Okay. All right. Thank you.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Linda',
+    start: 27566,
+    end: 27886
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Dawson',
+    start: 28254,
+    end: 28622
+  },
+  {
+    entity_type: 'organization',
+    text: 'Civeti Mover',
+    start: 29206,
+    end: 29782
+  },
+  { entity_type: 'time', text: '07:00 a.m', start: 52016, end: 52488 },
+  { entity_type: 'time', text: 'nine', start: 52624, end: 52776 },
+  { entity_type: 'time', text: '10:00 a.m', start: 60760, end: 61288 },
+  { entity_type: 'time', text: '02:00 p.m', start: 61424, end: 61848 },
+  {
+    entity_type: 'duration',
+    text: 'ten years',
+    start: 78256,
+    end: 78664
+  },
+  {
+    entity_type: 'duration',
+    text: 'two years',
+    start: 78864,
+    end: 79480
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 111360,
+    end: 112540
+  },
+  {
+    entity_type: 'marital_status',
+    text: 'wife',
+    start: 148506,
+    end: 148906
+  }
+]
+
+-ID of RECORDING:----------------
+
+150620_61499370686_14539_121083
+
+-Utterances:----------------
+
+Speaker A: Hey. Hi, my name is Dawson calling you from Civdimover actually receive. I'm just calling. I'm calling.
+Speaker B: From where?
+Speaker A: From CVD mover. The removalist company.
+Speaker B: Yeah.
+Speaker A: Actually I think you had a word with Martin already. Right? So just a little calling you just like can we just like confirm this booking for you? Can we just make the.
+Speaker B: Booking for you?
+Speaker A: Can we just confirm this booking for you?
+Speaker B: I haven't managed to have a conversation with anybody about what's involved or extra costs or anything like that. No, you can't confirm anything until you go through it with me. Oh okay.
+Speaker A: You didn't have a word. You didn't. You didn't have a word with anyone, right? Correct.
+Speaker B: I have had a word with somebody. Yeah, I want you to ring me tomorrow please. Thank you. Goodbye.
+Speaker A: Hello and thank you. Have a good night. Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Dawson',
+    start: 10182,
+    end: 10566
+  },
+  {
+    entity_type: 'organization',
+    text: 'Civdimover',
+    start: 11166,
+    end: 12054
+  },
+  {
+    entity_type: 'organization',
+    text: 'CVD mover',
+    start: 18350,
+    end: 19222
+  },
+  { entity_type: 'occupation', text: 'rem', start: 19454, end: 19910 },
+  { entity_type: 'occupation', text: 'st', start: 19454, end: 19910 },
+  {
+    entity_type: 'person_name',
+    text: 'Martin',
+    start: 25710,
+    end: 26206
+  }
+]
+
+-ID of RECORDING:----------------
+
+155246_61439537260_14539_121095
+
+-Utterances:----------------
+
+Speaker A: Hello.
+Speaker B: Hi, Sharon, this is June from CBD Movers customer service team. How are you?
+Speaker A: From wherever?
+Speaker B: From CBD movers regarding your movement job, do apologize to call you at this time. But Sharon, we got an update from the movers that you want to start the job around 02:00 p.m. i don't.
+Speaker A: Know why you got an update. I spoke to Vincent today at the office and he sorted everything. So I'm not quite sure why I'm now getting an update, but yes. Okay. Yes.
+Speaker B: So at what time you want the movers? Because time slot is between ten to 02:00 p.m. so they can come anytime in between that.
+Speaker A: Okay, so I made it very clear I needed afternoon because I'm at work between ten and two. So I needed afternoon. So they told me, he told me, he told me after 02:00 it would be okay, fine.
+Speaker B: Just allow me a moment please. Let me check with the dispatch team.
+Speaker A: I'm already getting edgy feelings. Now I've got the dispatch.
+Speaker B: Okay, so in that case, Sharon, can you hear me?
+Speaker A: Yeah, I can. Yes, I can hear you. Yeah.
+Speaker B: So in that case, can I give you two to 06:00 p.m. slot?
+Speaker A: Can you give me what between two.
+Speaker B: To 06:00 p.m. movers will come?
+Speaker A: Yeah, yeah, yeah, yeah. That would be wonderful.
+Speaker B: Between two and 06:00 p.m. fine. Thank you so much for confirming. So I'm changing the, so do I need to see? No, no.
+Speaker A: Okay. You don't have what will happen now?
+Speaker B: Now we are going to send the mover between two to 06:00 p.m. anytime instead of ten to two. Okay.
+Speaker A: And somebody will ring me beforehand or what will happen?
+Speaker B: Yes, they will give you half an hour notice before coming.
+Speaker A: Excellent. All right. Okay.
+Speaker B: All right. Thank you so much.
+Speaker A: Thank you.
+Speaker B: Okay. Thank you, Sharon. I'm just making the changes and I will resend the email to you.
+Speaker A: Okay.
+Speaker B: With the, okay, thank you so much. Thank you for choosing CVT movers. You were speaking to June. Bye.
+Speaker A: Welcome. Thank you. Between two.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Sharon',
+    start: 20478,
+    end: 20830
+  },
+  {
+    entity_type: 'person_name',
+    text: 'June',
+    start: 21166,
+    end: 21398
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD Movers',
+    start: 21710,
+    end: 22502
+  },
+  {
+    entity_type: 'organization',
+    text: 'customer service team',
+    start: 22526,
+    end: 23406
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD movers',
+    start: 26720,
+    end: 27784
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Sharon',
+    start: 32408,
+    end: 32800
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 33896,
+    end: 34256
+  },
+  { entity_type: 'time', text: '02:00 p.m', start: 35992, end: 36820 },
+  {
+    entity_type: 'person_name',
+    text: 'Vincent',
+    start: 40816,
+    end: 41552
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 52456,
+    end: 52776
+  },
+  { entity_type: 'time', text: 'ten', start: 54128, end: 54336 },
+  { entity_type: 'time', text: '02:00 p.m', start: 54536, end: 54928 },
+  { entity_type: 'time', text: 'ten', start: 62256, end: 62504 },
+  { entity_type: 'time', text: 'two', start: 62736, end: 62968 },
+  { entity_type: 'time', text: '02:00', start: 68800, end: 69232 },
+  {
+    entity_type: 'organization',
+    text: 'dispatch team',
+    start: 74296,
+    end: 75260
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Sharon',
+    start: 88850,
+    end: 89330
+  },
+  { entity_type: 'time', text: 'two', start: 94106, end: 94266 },
+  { entity_type: 'time', text: '06:00 p.m', start: 94498, end: 94914 },
+  { entity_type: 'time', text: 'two', start: 98818, end: 99026 },
+  { entity_type: 'time', text: '06:00 p.m', start: 99258, end: 99714 },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 99762,
+    end: 100122
+  },
+  { entity_type: 'time', text: 'two', start: 103912, end: 104144 },
+  {
+    entity_type: 'time',
+    text: '06:00 p.m',
+    start: 104376,
+    end: 105220
+  },
+  {
+    entity_type: 'occupation',
+    text: 'mover',
+    start: 115624,
+    end: 115896
+  },
+  { entity_type: 'time', text: 'two', start: 116224, end: 116416 },
+  {
+    entity_type: 'time',
+    text: '06:00 p.m',
+    start: 116648,
+    end: 117128
+  },
+  { entity_type: 'time', text: 'ten', start: 118336, end: 118496 },
+  { entity_type: 'time', text: 'two', start: 118696, end: 118952 },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 123680,
+    end: 124136
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Sharon',
+    start: 133133,
+    end: 133405
+  },
+  {
+    entity_type: 'organization',
+    text: 'CVT movers',
+    start: 140197,
+    end: 140901
+  },
+  {
+    entity_type: 'person_name',
+    text: 'June',
+    start: 141645,
+    end: 141853
+  }
+]
+
+-ID of RECORDING:----------------
+
+142631_61410618380_14539_121048
+
+-Utterances:----------------
+
+Speaker A: Hello?
+Speaker B: Hi, this is John from CBD Movers. Hi, am I speaking with Kelly? Yeah, how are you doing today?
+Speaker A: Good, thanks. How are you?
+Speaker B: Good, thank you for asking. Kelly, this call is in regards to a quick feedback as you recently moved using our services. I would like to know if you are satisfied with that.
+Speaker A: Yeah, it was fine.
+Speaker B: Oh, great. To know that if I would ask you to rate our services from one to five, how much would you rate as five is the best?
+Speaker A: Yeah, five.
+Speaker B: Oh great. Thank you so much for the wonderful feedback. Can you please reply replicate the same on our Google platform so that our movers can be rewarded for their hard work?
+Speaker A: Sorry.
+Speaker B: Can you please replicate the same feedback on our Google platform so that our movers can be rewarded?
+Speaker A: Sure. When I have a chance I will.
+Speaker B: For that, I have just sent you a link on your email as well as on the phone. Simply, you just have to click on the link. Collect this thousand submit. It hardly takes you 30 seconds and it would make my day.
+Speaker A: Okay, no worries.
+Speaker B: Yeah.
+Speaker A: I will just say though, like, I had no issues with the movers. They were fine, but they charged me a fee for walking up the street. They charged me between 40 and $50 and I had to decide on what amount to give them to for walking from the driveway to the apartment. I thought that was a bit rich.
+Speaker B: But anyway, no issues. Good news for you. We are running a coupon ceremony today. What we do here. We are running a coupon ceremony today. What I can do for you, I can generate that coupon for you right now. If you just rate our services for the movers, I can generate the coupon for you. Worth $50.
+Speaker A: For what?
+Speaker B: Which you can use on are your next moving service or cleaning services, whichever you prefer, you can use on that with us.
+Speaker A: Oh, I won't be moving for a long time. I've just moved in.
+Speaker B: So as you, as you have mentioned that you have recently moved, this might be possibility that you are just checking for the cleaning services as well. We have that tenant or company as well.
+Speaker A: Oh, I've just had everything cleaned before I moved in, so. Yeah.
+Speaker B: Okay.
+Speaker A: Yeah, I just wanted to provide you that feedback, that's all.
+Speaker B: Yeah, that would be great.
+Speaker A: Pardon?
+Speaker B: Yeah, that would be great. If, if you want that coupon, I can generate it right now. But if you don't, that's for your choice.
+Speaker A: Yeah, you can, you can send it to me and I'll have a look whether I use it or not. I don't know if I need it or not.
+Speaker B: Just, I have to go anyway.
+Speaker A: I can't talk anymore. I'm in the middle of dinner with guests. So.
+Speaker B: So no issues. You can take your time. Whenever you got the time. You can read the thing.
+Speaker A: Yes.
+Speaker B: And once your feedback will be live, I will be happy to generate this coupon.
+Speaker A: No worries.
+Speaker B: Okay.
+Speaker A: Thank you.
+Speaker B: You are talking to John. Thank you for choosing CBD movers. Have a great day ahead. Bye bye, Kelly.
+Speaker A: Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'John',
+    start: 12934,
+    end: 13110
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD Movers',
+    start: 13294,
+    end: 14530
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Kelly',
+    start: 18966,
+    end: 19650
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Kelly',
+    start: 28288,
+    end: 28616
+  },
+  {
+    entity_type: 'organization',
+    text: 'Google',
+    start: 55606,
+    end: 55910
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 57070,
+    end: 57526
+  },
+  {
+    entity_type: 'organization',
+    text: 'Google',
+    start: 66590,
+    end: 66870
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 68598,
+    end: 68942
+  },
+  {
+    entity_type: 'duration',
+    text: '30 seconds',
+    start: 82658,
+    end: 83674
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 95826,
+    end: 96202
+  },
+  {
+    entity_type: 'money_amount',
+    text: '40',
+    start: 103386,
+    end: 103610
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$50',
+    start: 103826,
+    end: 104394
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 132656,
+    end: 133460
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$50',
+    start: 136234,
+    end: 137230
+  },
+  {
+    entity_type: 'person_name',
+    text: 'John',
+    start: 226706,
+    end: 227058
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD movers',
+    start: 227786,
+    end: 228546
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Kelly',
+    start: 229898,
+    end: 230594
+  }
+]
+
+
+-ID of RECORDING:----------------
+
+173259_61410769514_14539_121071
+
+-Utterances:----------------
+
+Speaker A: Hi, Parnita. This side. Zoe, your call has been transferred to me.
+Speaker B: Yes, Zoe, hi. Look, I'm just calling you back. My partner just called me and they've shared some reviews with me, and I'm gonna be reading. The reviews that I'm reading are terrible. So I just want to make sure that goes right on the day of the moving, because I have no other day to. So, firstly, I want to make sure that the movers arrive on time as well.
+Speaker A: Okay.
+Speaker B: That's the only window. Right. And secondly, like, obviously, I have my furniture and everything, like a double bed and everything, so I don't want any issues in terms of, you know, they can't lift the items, they don't have the appropriate tools. So just want to make sure that they have everything.
+Speaker A: No worries. They will be carrying the tools as mentioned that. Okay. And, you know, you have been booked for the first job for the day, so any minimal chance of any delay. Okay, so no worries. And I will be there to, you know, if any concern happens, I will be there to assist you.
+Speaker B: Yeah. And, yeah, like, I don't want any.
+Speaker A: Issues because I do understand you are being just conscious regarding the move, you know, after you have read the reviews.
+Speaker B: Yes. Yeah, they are terrible reviews. So I'm really worried. And look, I want to get these services future as well. So I'm hoping there are no issues on the day itself. And I would like to mention before, there is timber flooring in one of my bedrooms. So I just want to make sure there are no scratches, no damage or anything as well to the property.
+Speaker A: No worries. You know, they will be really careful.
+Speaker B: Okay. So I just speak to the movers whenever you can?
+Speaker A: Yes, yes, no worries. I'll update this to the team as well. Plus, you know, I'll update movers to ring you 30 minutes prior.
+Speaker B: Okay, yeah, that's fine as well. Are you able to send me your contact number as well?
+Speaker A: You know, that's the only way I can be contacted or the best you can do is just reply back to any of my text or email. I'll ring you.
+Speaker B: Okay, sure. Okay. So, yeah, like, okay, I'm really worried. Like, I don't want to rely on that, but I'm just really worried. So I don't want any issues of.
+Speaker A: The day of no worries. I'll personally take care of it. And I, you know, we won't be, you know, making you regret for stressing us.
+Speaker B: Yeah, yeah, no, please.
+Speaker A: No, I do understand. You know, it happens, you know, we get conscious with our things, you know, once we get some negativity around. So no worries. I'll be there to help you.
+Speaker B: Absolutely. Because they just sent me the reviews and I'm like, I was freaking out and I'm like, okay, I'll just speak to whoever. I'm like, there's limited. I mean, there's furniture in my house, so hopefully they have the right tools to pick them up as well.
+Speaker A: Yes, they will be carrying the trolleys and trolleys, so no worries.
+Speaker B: And also there's a boarding bay in my building which I've booked for them so they can park with shoes as well, so it shouldn't get.
+Speaker A: Okay, no worries. Yep, all done. No issues.
+Speaker B: And my booking for the cleaning has already been cancelled because there's some issue with tenant. But it's still showing up on my profile. So hopefully everything is cancelled on that end.
+Speaker A: You know, the person you spoke to is new into the system, so maybe there was some confusion. It has been cancelled and I was notified regarding that, so no worries. It has been cancelled. I'm confirming that.
+Speaker B: Okay. Thank you so much, though. We appreciate your help.
+Speaker A: No worries. No issues. I'm here to help you every time, so nothing to worry with. Okay? No worries. Anything else you want me to help you with?
+Speaker B: No, that was all. Just wanted to speak to you and get things confirmed.
+Speaker A: Yeah, no worries. I do understand. Thank you.
+Speaker B: Thanks so much, Zoe.
+Speaker A: Appreciate it. No worries. Thank you. Thanks for choosing CBD. You were talking to Zoe. Have a nice day. Bye bye. Thank you. Booking.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Parnita',
+    start: 3056,
+    end: 3624
+  },
+  { entity_type: 'person_name', text: 'Zoe', start: 4062, end: 4406 },
+  { entity_type: 'person_name', text: 'Zoe', start: 8062, end: 8478 },
+  { entity_type: 'duration', text: 'day', start: 26702, end: 26886 },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 30518,
+    end: 30862
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 108584,
+    end: 109016
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 120806,
+    end: 121366
+  },
+  {
+    entity_type: 'duration',
+    text: '30 minutes',
+    start: 121990,
+    end: 122598
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Zoe',
+    start: 259948,
+    end: 260260
+  },
+  { entity_type: 'drug', text: 'CBD', start: 263468, end: 263924 },
+  {
+    entity_type: 'person_name',
+    text: 'Zoe',
+    start: 264756,
+    end: 265060
+  }
+]
+
+-ID of RECORDING:----------------
+
+141706_61295706381_14539_121019
+
+-Utterances:----------------
+
+Speaker A: Hi, Mary. My name is Mary, calling from CVD movers. Hi, how are you doing?
+Speaker B: Not too bad, and you?
+Speaker A: I'm also good. So may I just got your online inquiry regarding the move. So you're looking for a move for 24 September, right, I'm sorry? You're looking for the move, right, for 24 September from big place. Exactly.
+Speaker B: That's not. It's not definite, but.
+Speaker A: Okay. And I had other checked here, like, you had already booked a job. Tentative job with us. Right. So is it the same addresses? I think, like it's a promotion. Carrington event hostel. Yeah.
+Speaker B: Yeah.
+Speaker A: Is it for the same or like, we have to move something else or.
+Speaker B: No, just the one. Buy boxes and bags, that's all.
+Speaker A: Okay, no worries. So do you want to confirm the job? Like, I have the details here. You had booked with us two main 4.5 tintra. Like, you had given the details to Tracy. She is one of my colleagues. So just confirming here. Like, do you want to confirm the job 24 or.
+Speaker B: I'm asking for quotes first before I decide who I'm going to go with.
+Speaker A: Okay. So she has already given you the prices. I think 120 will be your early price. And there's one of the $60 for the call out.
+Speaker B: Did I speak to you the other day?
+Speaker A: Yeah, actually. You had already. Yeah, Joyce, she is one of my colleagues. Yeah.
+Speaker B: Did you just ring me because you want to know what was going on?
+Speaker A: Yeah. Uh huh. Yeah. Actually right now I just got your online inquiry. Might be your address by mistake or just confirming here. That's why. Like, you had raised the inquiry by mistake or you want to book because.
+Speaker B: You had a. I'm just ringing around. I don't know who to go with. I don't know how long it's going to take me. So I'm still inquiring. I haven't made a decision.
+Speaker A: That's not an issue. Like, if you want, I can just send you, you know, the desk jobs confirmation. You can check there. Right? Tentative confirmation. Everything is mentioned there.
+Speaker B: Yeah, I know. Okay. Just leave it. Thank you. Thank you very much.
+Speaker A: All right, no worries. Thank you so much for your time. Have a good day. Bye.
+
+-Entity Detection :----------------
+
+[
+  { entity_type: 'person_name', text: 'Mary', start: 7240, end: 7632 },
+  { entity_type: 'person_name', text: 'Mary', start: 8318, end: 8718 },
+  {
+    entity_type: 'organization',
+    text: 'CVD movers',
+    start: 9486,
+    end: 10890
+  },
+  {
+    entity_type: 'date',
+    text: '24 September',
+    start: 23790,
+    end: 24942
+  },
+  {
+    entity_type: 'date',
+    text: '24 September',
+    start: 30654,
+    end: 32050
+  },
+  {
+    entity_type: 'organization',
+    text: 'Carrington event hostel',
+    start: 53246,
+    end: 56022
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Tracy',
+    start: 85658,
+    end: 86050
+  },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 103354,
+    end: 104122
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 106956,
+    end: 107604
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Joyce',
+    start: 116716,
+    end: 117212
+  }
+]
+
+-ID of RECORDING:----------------
+
+144419_61435922309_14539_121083
+
+-Utterances:----------------
+
+Speaker A: Hello? Hello? Hi Gabriel, my name is Dawson calling you from civilim, over. Hi, how are you?
+Speaker B: Good, thank you.
+Speaker A: I'm just calling you regarding your job. That is for tomorrow, right. Between 07:00 a.m. to 09:00 a.m. right. And I think like, you know, we booked like a bigger truck for you. Like eight ton truck, right? Correct. Yes.
+Speaker B: Yeah.
+Speaker A: The 810 truck. Right. And sorry, I think wrongly, Eddie put the like the price 130. I think it's a 140 /hour right. And half an hour quality. No fuel charges, no insurance charges. Right. Nothing surprised, nothing hidden. That's right. That's 140 /hour right. And with half an hour quality, right. Wrong. Sorry. We only put like a 130. Okay, that's 140 an hour quality, 1 hour minimum. After the 1 hour, we charge by half an hour. Oh, sorry. Okay. Uh, can you. Sorry, can you hold for a minute, please? Just 1 minute. I just need 1 minute quickly. Just 1 minute. Hold on. Thank you. I really appreciate time and patience. Sorry for the long hold. Just asking to you. Gabriel. Gabriel, what stuff you're having? Like, it's a two bedroom stuff. Bedroom stuff. Oh, but you got 50 boxes, right? 50 pack boxes.
+Speaker B: Yeah. So it's a three bedroom house, double story, and approximately that many boxes, I just estimated.
+Speaker A: Okay. And they're all small boxes, medium boxes.
+Speaker B: Just make sure some of. Yes, some of them are medium to large, but none that are massive.
+Speaker A: Okay. Can we do one thing for you? We give you like a ten ton truck rather than giving you 810 truck. There's only $10 difference. But if we can give you like, you know, the life size of truck so we can make it 150, the usually charges like 100 7180. Well, they get 150 and everything can fit easily in one truck. You don't have to worry about that. Can we? That's fine. So we can give you 1010 truck. Okay. And with the price of 150. Okay, include everything and with half an hour quality. Okay. All good? Yep.
+Speaker B: Thank you.
+Speaker A: All done?
+Speaker B: Yes, thank you.
+Speaker A: No problem. Thank you. Have a good day. Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Gabriel',
+    start: 21038,
+    end: 21614
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Dawson',
+    start: 22174,
+    end: 22566
+  },
+  {
+    entity_type: 'organization',
+    text: 'civilim',
+    start: 23246,
+    end: 23622
+  },
+  { entity_type: 'time', text: '07:00 a.m', start: 31720, end: 32248 },
+  { entity_type: 'time', text: '09:00 a.m', start: 32416, end: 32776 },
+  {
+    entity_type: 'person_name',
+    text: 'Eddie',
+    start: 42808,
+    end: 43008
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 44024,
+    end: 44656
+  },
+  {
+    entity_type: 'money_amount',
+    text: '140',
+    start: 45376,
+    end: 45848
+  },
+  { entity_type: 'duration', text: 'hour', start: 45904, end: 46264 },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 47088,
+    end: 47496
+  },
+  {
+    entity_type: 'money_amount',
+    text: '140',
+    start: 54170,
+    end: 54478
+  },
+  { entity_type: 'duration', text: 'hour', start: 54484, end: 55090 },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 56058,
+    end: 56466
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 58834,
+    end: 59226
+  },
+  {
+    entity_type: 'money_amount',
+    text: '140',
+    start: 60178,
+    end: 61578
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 61594,
+    end: 61826
+  },
+  { entity_type: 'duration', text: '1 hour', start: 62274, end: 62690 },
+  { entity_type: 'duration', text: '1 hour', start: 63794, end: 64346 },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 65650,
+    end: 66642
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Gabriel',
+    start: 201004,
+    end: 201532
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Gabriel',
+    start: 201636,
+    end: 202060
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$10',
+    start: 234070,
+    end: 234446
+  },
+  {
+    entity_type: 'money_amount',
+    text: '100',
+    start: 239606,
+    end: 239838
+  },
+  {
+    entity_type: 'money_amount',
+    text: '7180',
+    start: 239854,
+    end: 240678
+  },
+  {
+    entity_type: 'money_amount',
+    text: '1010',
+    start: 249502,
+    end: 249822
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 254478,
+    end: 254846
+  }
+]
+
+-ID of RECORDING:----------------
+
+144212_61417111256_14539_121098
+
+-Utterances:----------------
+
+Speaker A: Thank you for calling CBD movers. My name is Sophia from customer care. How can I help you today?
+Speaker B: Hi, I'm just calling in regards to an inquiry I made over the weekend. Okay, can I give you a reference number?
+Speaker A: No, we have your details. It's 684-3247 is it correct?
+Speaker B: Actually, I'm sure you are correct. I'm trying to bring down. Yes, it is.
+Speaker A: Okay, thanks for confirming. So am I speaking with Jessica?
+Speaker B: Yeah, you are.
+Speaker A: Okay. Thanks for confirming your name. Yes, your job has been completed. So how can I help you?
+Speaker B: Okay, so I'm just. I just checked my bank detail, my bank account, and it looks like the amount that was taken out of my account seems to not be the correct amount. So when I called through, I was quoted $120. And the guy said that at the time, you guys were having a sale and there was a lot of things that were taken into account that they normally would charge, but they're not charging now. He did mention the $60 for the call out fee, but he said that that would be taken out of the 120. So that would mean that I would only have to pay the $60 at the time of the pickup because I had already paid the dollar 60 up front. So in total, that would have been 120.
+Speaker A: Okay.
+Speaker B: But when I checked my account, it says $60, which is what I paid. And I agree with that. But then it says that when they collected. When they collected the money in person, I had to pay $182.97.
+Speaker A: Okay. I sincerely apologize for the inconvenience caused you. Don't worry. I'm here to help you. Jessica, I need to consult with my dispatch regarding the same because first I need to check the payment details. Okay. After that, I'll give you the resolution from my end. Yeah. So may I please call?
+Speaker B: Yeah, yeah, no worries. Thank you.
+Speaker A: Welcome. Please chat online. Thank you. Thanks for being on hold.
+Speaker B: That's okay.
+Speaker A: Yeah. Sorry for the long hold. I really appreciate your patience. So, Jessica, I just had a word with my dispatching and would like to inform you, according to the working hours in charge, the final payment. Okay. According to the working hours, plus call out. Okay. And call out is a one time charge only. Okay. The call out fee is a standard charge that covers the expenses associated with traveling from the drop off to our base. And also we do not charge any depot to depot like others companies. To other companies too. Okay.
+Speaker B: Right. Sorry, sorry, sorry.
+Speaker A: According to the working class team SARC payment. And your job. Yeah. As the job, start time was one time pm and stop time was 02:25. P.m. okay. One and half hour is working hours plus half an hour for the call out. Okay, so according to the working hours, you need to pay $240 from which you already made a payment with $60 rest. You paid $180. Okay.
+Speaker B: Right. Okay. Okay.
+Speaker A: I hope.
+Speaker B: Yeah. Look, they you did advise well, not you. I'm not too sure who I spoke to previously about giving me a $50 voucher, but I'll rather have at least a $50 into back into my account because they were the way that they sold the actual for me to move my stuff with you guys Washington, that it would only be $120.
+Speaker A: So I can understand. Jessica, I can understand. But you can check your confirmation mail too. In the confirmation mail, it is clearly mentioned that you need to pay half an hour call out as an advance for this booking. Okay? And it's a one time charge for the whole job.
+Speaker B: All right, fair enough. That's fine. I'll just leave it as that.
+Speaker A: Okay. Thank you so much for understanding. Anything else I can do for you?
+Speaker B: No, that's okay. Thank you.
+Speaker A: Okay. Jessica, thank you for choosing CBD movers. You are speaking with Sophia. Have a great day. Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'organization',
+    text: 'CBD movers',
+    start: 1798,
+    end: 2654
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Sophia',
+    start: 3174,
+    end: 3534
+  },
+  {
+    entity_type: 'organization',
+    text: 'customer care',
+    start: 3830,
+    end: 4606
+  },
+  {
+    entity_type: 'number_sequence',
+    text: '684-3247',
+    start: 21510,
+    end: 24686
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Jessica',
+    start: 39976,
+    end: 40780
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$120',
+    start: 71132,
+    end: 72880
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 91510,
+    end: 92610
+  },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 98430,
+    end: 99534
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 103606,
+    end: 104398
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'dollar 60',
+    start: 108814,
+    end: 109358
+  },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 111798,
+    end: 112970
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 120040,
+    end: 120880
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$182.97',
+    start: 131272,
+    end: 135380
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Jessica',
+    start: 142632,
+    end: 143332
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Jessica',
+    start: 275878,
+    end: 276422
+  },
+  {
+    entity_type: 'organization',
+    text: 'depot',
+    start: 299844,
+    end: 300140
+  },
+  {
+    entity_type: 'time',
+    text: '02:25. P.m',
+    start: 327758,
+    end: 329014
+  },
+  {
+    entity_type: 'duration',
+    text: 'One and half hour',
+    start: 329542,
+    end: 330654
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 331982,
+    end: 332486
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$240',
+    start: 337166,
+    end: 338702
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 340518,
+    end: 341382
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$180',
+    start: 342630,
+    end: 344290
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$50',
+    start: 361450,
+    end: 362450
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$50',
+    start: 365106,
+    end: 365842
+  },
+  {
+    entity_type: 'location',
+    text: 'Washington',
+    start: 375658,
+    end: 376326
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$120',
+    start: 377450,
+    end: 379030
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Jessica',
+    start: 383250,
+    end: 383842
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 389978,
+    end: 390442
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Jessica',
+    start: 412788,
+    end: 413220
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD movers',
+    start: 413988,
+    end: 414852
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Sophia',
+    start: 415596,
+    end: 415980
+  }
+]
+
+-ID of RECORDING:----------------
+
+151650_61425116575_14539_121048
+
+-Utterances:----------------
+
+Speaker A: Hello, Lisa speaking.
+Speaker B: Hi, this is John from CBD Movers. Am I speaking with Lisa?
+Speaker A: Yes. Hi, John.
+Speaker B: How are you doing today? Yeah, good, thanks, Lisa, this call is in regards to a quick feedback. As you have recently moved using our services, I would like to know if you are satisfied with that.
+Speaker A: I was satisfied. Thank you so much.
+Speaker B: Okay, great to know that. Lisa, if I would ask you to rate our services from one to five, how much would you rate as five is the best?
+Speaker A: I would say five.
+Speaker B: Oh, great. Thank you so much for the wonderful feedback.
+Speaker A: You're welcome.
+Speaker B: Lisa, can you replicate the same feedback on our Google platform so that removers can be rewarded for that?
+Speaker A: Yes, of course.
+Speaker B: Allow me a minute. I'm just sharing your link on your email as well as on your mobile number so that you can do the same right now.
+Speaker A: Lovely.
+Speaker B: Great. Please do check your register email id as well as your phone. I have shared the link with you.
+Speaker A: All right, I'll just wait for it to come through.
+Speaker B: Yes, simply just. You have to click on the link, select the start and submit.
+Speaker A: I haven't got anything yet, but it shouldn't be long.
+Speaker B: I have shared the link with you. Allow me.
+Speaker A: I've got it now. I've got it now.
+Speaker B: Oh, great. You just simply have to click on the link, select the stars and submit.
+Speaker A: Done.
+Speaker B: Great. Allow me a minute.
+Speaker A: Jessica.
+Speaker B: Yeah. Good. Thank you so much for doing. Let me just recheck it for you. Yeah. Is it under the name of Lisa Cirillo?
+Speaker A: Yes, that's correct.
+Speaker B: Great. I got the review. Great. Thank you so much for this effort. I really appreciate it. Lisa, one thing for you, we are running a coupon ceremony today and I'm happy to offer you dollar 50 coupon which you can use on your next services with us. Rather it's clean, or rather it's moving.
+Speaker A: Thank you.
+Speaker B: You're welcome. Is there anything else, Liz, I can do for you?
+Speaker A: That's all. Thank you so much.
+Speaker B: You're welcome. Have a great day.
+Speaker A: You too. Bye bye.
+Speaker B: Bye bye. C e r a o l o. C E R A. Yeah.
+Speaker A: But as for.
+Speaker B: The.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Lisa',
+    start: 11120,
+    end: 11456
+  },
+  {
+    entity_type: 'person_name',
+    text: 'John',
+    start: 14894,
+    end: 15166
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD Movers',
+    start: 15446,
+    end: 16534
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lisa',
+    start: 17326,
+    end: 18050
+  },
+  {
+    entity_type: 'person_name',
+    text: 'John',
+    start: 19198,
+    end: 19770
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lisa',
+    start: 24510,
+    end: 24982
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lisa',
+    start: 37606,
+    end: 37966
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lisa',
+    start: 51870,
+    end: 52302
+  },
+  {
+    entity_type: 'organization',
+    text: 'Google',
+    start: 55760,
+    end: 56200
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Jessica',
+    start: 131360,
+    end: 132340
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lisa Cirillo',
+    start: 139490,
+    end: 140962
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lisa',
+    start: 150530,
+    end: 151226
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'dollar 50',
+    start: 156834,
+    end: 157218
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Liz',
+    start: 168358,
+    end: 168550
+  },
+  {
+    entity_type: 'organization',
+    text: 'C e r a o l o',
+    start: 264590,
+    end: 266650
+  },
+  {
+    entity_type: 'organization',
+    text: 'C E R A',
+    start: 267470,
+    end: 269090
+  }
+]
+
+-ID of RECORDING:----------------
+
+155824_61452235997_14539_121095
+
+-Utterances:----------------
+
+Speaker A: Calling CBT movers, this is June from customer service team, how may I help you?
+Speaker B: Hi there, I'm just wondering if it's too late to reschedule a booking from tomorrow.
+Speaker A: Not an issue. I can help you for that. Please help me with your booking number.
+Speaker B: Yes, the booking number is 684 155.
+Speaker A: 6841. Triple five. Let me check just for me a moment. Am I speaking to Shura?
+Speaker B: Yes, that's right.
+Speaker A: Okay, so sure as I can check, it is booked for tomorrow between 10:00 a.m. and 02:00 p.m. slot. So as I understand, you want to reschedule this job for some other day.
+Speaker B: Yes, please.
+Speaker A: Okay, so can you please let me know the date?
+Speaker B: Yeah, if I can do Tuesday the 26th please.
+Speaker A: Tuesday, just give me a moment. So Tuesday 24th, right.
+Speaker B: Oh, sorry, the Thursday.
+Speaker A: 26Th. Okay, and would you like to keep the same slot?
+Speaker B: Yes, please.
+Speaker A: Okay, fine. Shura, I will check the availability from dispatch team and then I can go ahead with the changes in the booking. Okay, so may I put your call on hold please, just for two to three minutes so that I can check the viability from team. I will make sure to give you the best possible resolution on this. Thank you so much.
+Speaker B: Please be on the call.
+Speaker A: Thanks for holding the line, Shura. I appreciate your patience. Yeah, so we do have the availability on 26th of this month, that is Thursday. And I'm just going ahead and making the changes in the booking. Is it fine?
+Speaker B: Yes, please.
+Speaker A: Okay, fine. So now it's booked for 26 September and I'm sending you the email confirmation also for the same.
+Speaker B: Perfect. Thank you so much.
+Speaker A: Anything else apart from this? I can help you.
+Speaker B: No problem, please.
+Speaker A: Okay, thank you so much. Shuna, thank you for choosing CBD movers. You are speaking to June. Thanks, bye.
+Speaker B: Two, three four bedroom. Three, four bedroom. It will be data.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'organization',
+    text: 'CBT movers',
+    start: 512,
+    end: 1286
+  },
+  { entity_type: 'person_name', text: 'June', start: 1606, end: 1838 },
+  {
+    entity_type: 'organization',
+    text: 'customer service team',
+    start: 2182,
+    end: 3070
+  },
+  {
+    entity_type: 'number_sequence',
+    text: '684 155',
+    start: 21950,
+    end: 26050
+  },
+  {
+    entity_type: 'number_sequence',
+    text: '6841',
+    start: 27770,
+    end: 29138
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'Triple five',
+    start: 29194,
+    end: 29818
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Shura',
+    start: 33506,
+    end: 34270
+  },
+  { entity_type: 'time', text: '10:00 a.m', start: 39978, end: 40450 },
+  { entity_type: 'time', text: '02:00 p.m', start: 40634, end: 41122 },
+  { entity_type: 'duration', text: 'day', start: 44738, end: 45310 },
+  {
+    entity_type: 'date',
+    text: 'Tuesday the 26th',
+    start: 55384,
+    end: 56656
+  },
+  {
+    entity_type: 'date',
+    text: 'Tuesday 24th',
+    start: 65496,
+    end: 66640
+  },
+  {
+    entity_type: 'date',
+    text: 'Thursday. 26Th',
+    start: 70648,
+    end: 74128
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Shura',
+    start: 80066,
+    end: 80402
+  },
+  {
+    entity_type: 'organization',
+    text: 'dispatch team',
+    start: 82122,
+    end: 82922
+  },
+  {
+    entity_type: 'duration',
+    text: 'two to three minutes',
+    start: 90146,
+    end: 90802
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Shura',
+    start: 181840,
+    end: 182144
+  },
+  {
+    entity_type: 'date',
+    text: '26th of this month',
+    start: 187948,
+    end: 189476
+  },
+  {
+    entity_type: 'date',
+    text: '26 September',
+    start: 198988,
+    end: 200220
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Shuna',
+    start: 213406,
+    end: 213726
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD movers',
+    start: 214518,
+    end: 215302
+  },
+  {
+    entity_type: 'person_name',
+    text: 'June',
+    start: 216086,
+    end: 216294
+  },
+  {
+    entity_type: 'location',
+    text: 'Two, three four bedroom',
+    start: 244760,
+    end: 248016
+  },
+  {
+    entity_type: 'location',
+    text: 'Three, four bedroom',
+    start: 248048,
+    end: 249340
+  }
+]
+
+-ID of RECORDING:----------------
+
+190744_61430434252_14539_121011
+
+-Utterances:----------------
+
+Speaker A: Thank you for staying on the line. Are you there?
+Speaker B: Yep.
+Speaker A: Hi, my name is Frank from 365 cleaners. Can you hear me? So you call us in, transfer me regarding the cleaning services. You want the cleaning services?
+Speaker B: I just want a quote. Please.
+Speaker A: Okay, no problem. I will provide you that.
+Speaker B: Yep. I see a quote for a end of lease clean for a two bedroom apartment, toilet, one bathroom with a bathtub and a kitchen, one living area, all hard floors, no carpet.
+Speaker A: Thank you so much for the. All the information and on which level it is like on which floor its department is. Sorry. Perfectly fine, so. Got it. You said two bedrooms. How many toilets at the property?
+Speaker B: One.
+Speaker A: Toilet, hallway, living dining area.
+Speaker B: No dining area. Just one living area.
+Speaker A: Okay. Apart from that, any balcony? Garage at the property?
+Speaker B: There's a balcony that does. Yeah.
+Speaker A: Okay. Garage. No garage. Oops, sorry. There is a garage at the property.
+Speaker B: No garage, no.
+Speaker A: Will you please provide me the postal code of the property on which you own the thinning. The postal code?
+Speaker B: St. 3183.
+Speaker A: Sorry.
+Speaker B: St. Kilda. East 3183.
+Speaker A: 183. Thank you for all the information. Okay. Okay, so may I know your name for the reference?
+Speaker B: Yeah, same.
+Speaker A: S a m. Right.
+Speaker B: S I. M. Yep.
+Speaker A: S I m. Okay.
+Speaker B: S I am. Yep.
+Speaker A: And your last name?
+Speaker B: Eads. Eids.
+Speaker A: E I g. S e I d. S e as in alpha, I as in India. G as in George, s as in Sam. Right.
+Speaker B: A as in apple. D as in dog, s as in Sam.
+Speaker A: Got. Thank you for the information. Okay, let me just check the prices for you. Okay, yeah, beautiful.
+Speaker B: Thank you.
+Speaker A: Okay, so thank you. Let me just check. Thank you for all the information and the prices that I'm going to offer you. Okay. Is inclusive of the GSP, so no hidden charge, no surprise charge on the day of cleaning. Okay. And. And the best part is like, we have hundred percent bond back guarantee in that it means after the cleaning, if you still believe, like, some of the area needs recleaning, you can call us back in between 72 hours and we will send our cleaners again to the property and they will clean that area without like clean that area free of cost. No charge for that. Okay. And regarding the services, we will send two professional cleaners to your property with all the equipments and all the chemicals with them to clean the property. And apart from that, if you have any oven stove in the kitchen and it's already included in our package and in inside, outside cupboards, inside windows, any light spots, outputs on the wall will also be covered in that. Okay, so in the bathroom, tiles, toilet seats, mirrors, venti area, everything inside the property will be done. Okay. So the charges I'm offering you with two professional cleaners with the fixed price of 350, okay? 350 inclusive of the GST. With two professional cleaners in which each and every corner of your property will be covered. 350? Including your balcony.
+Speaker B: Yeah. I'll give you a call back.
+Speaker A: Okay. Or else, if you want, I will arrange a call back for you.
+Speaker B: No, that's fine. I'll give you a call back. Thank you. Appreciate it.
+Speaker A: Okay. Just keep providing me your email address. I will send. Just provide me your email address. I will send a quote on your email.
+Speaker B: It's all good. 350. Got it. That's fine. Cheers, Frank. Have a good day, mate. Bye.
+Speaker A: Thank you. Thank you for your time.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Frank',
+    start: 10486,
+    end: 10710
+  },
+  {
+    entity_type: 'organization',
+    text: '365 cleaners',
+    start: 10958,
+    end: 12490
+  },
+  {
+    entity_type: 'location',
+    text: 'St. 3183',
+    start: 112040,
+    end: 114140
+  },
+  {
+    entity_type: 'location',
+    text: 'St. Kilda',
+    start: 117160,
+    end: 117896
+  },
+  {
+    entity_type: 'location',
+    text: 'East 3183',
+    start: 117928,
+    end: 118752
+  },
+  { entity_type: 'location', text: '183', start: 118776, end: 121820 },
+  {
+    entity_type: 'person_name',
+    text: 'S a m',
+    start: 136250,
+    end: 137034
+  },
+  {
+    entity_type: 'person_name',
+    text: 'S I. M',
+    start: 138450,
+    end: 139194
+  },
+  {
+    entity_type: 'person_name',
+    text: 'S I m',
+    start: 140850,
+    end: 141866
+  },
+  {
+    entity_type: 'person_name',
+    text: 'S I am',
+    start: 143210,
+    end: 143882
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Eads',
+    start: 147930,
+    end: 148538
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Eids',
+    start: 148594,
+    end: 149350
+  },
+  {
+    entity_type: 'person_name',
+    text: 'E I g',
+    start: 151530,
+    end: 152434
+  },
+  {
+    entity_type: 'person_name',
+    text: 'S e I d',
+    start: 152482,
+    end: 155562
+  },
+  {
+    entity_type: 'person_name',
+    text: 'S e as in alpha, I as in India',
+    start: 155586,
+    end: 159282
+  },
+  {
+    entity_type: 'person_name',
+    text: 'G as in George, s as in Sam',
+    start: 159346,
+    end: 160930
+  },
+  {
+    entity_type: 'person_name',
+    text: 'A as in apple',
+    start: 164350,
+    end: 165486
+  },
+  {
+    entity_type: 'person_name',
+    text: 'D as in dog, s as in Sam',
+    start: 165558,
+    end: 167890
+  },
+  {
+    entity_type: 'duration',
+    text: '72 hours',
+    start: 214168,
+    end: 214880
+  },
+  {
+    entity_type: 'occupation',
+    text: 'cleaners',
+    start: 215696,
+    end: 216096
+  },
+  {
+    entity_type: 'occupation',
+    text: 'professional cleaners',
+    start: 227656,
+    end: 228592
+  },
+  {
+    entity_type: 'occupation',
+    text: 'professional cleaners',
+    start: 256148,
+    end: 257036
+  },
+  {
+    entity_type: 'money_amount',
+    text: '350',
+    start: 258220,
+    end: 259132
+  },
+  {
+    entity_type: 'money_amount',
+    text: '350',
+    start: 259828,
+    end: 260732
+  },
+  {
+    entity_type: 'occupation',
+    text: 'professional cleaners',
+    start: 262820,
+    end: 263812
+  },
+  {
+    entity_type: 'money_amount',
+    text: '350',
+    start: 267820,
+    end: 268840
+  },
+  {
+    entity_type: 'phone_number',
+    text: '350',
+    start: 290328,
+    end: 290744
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Frank',
+    start: 292168,
+    end: 292456
+  }
+]
+
+-ID of RECORDING:----------------
+
+143224_61410401882_14539_121052
+
+-Utterances:----------------
+
+Speaker A: Hi, this is Tracy from CBD News. It's just a courtesy follow up call. Have you decided something regarding the move?
+Speaker B: Yeah, sure. On your website it asks what time to call and I quit 03:00 because that's when I finished work. But then you guys called me all afternoon while I was in the middle of class. You might go. Want to look at that?
+Speaker A: Okay. So have you decided something? You want to book the services?
+Speaker B: I haven't 100% decided how long. I've got a quite a big house. It's like five bedrooms and like shared stuff as well. How long do you think that would be like roughly, it's like five bedroom house.
+Speaker A: Let me quickly check your details. Just allow me a sec.
+Speaker B: There's no stairs on either one.
+Speaker A: Okay. There are no stairs. All ground. And like, it totally depend upon the, like, how much you keep your stuff ready to be moved for the movers. Hardly. When it's a five bedroom house, you movers take four to 5 hours to cover these kind of jobs. Okay. And yes, you are moving from point a to point b. Right. Let me check the distance between both the points. Roughly. You can take it to like four to 5 hours to cover this job. Near it will not take a lot of time. You're just moving 15 minutes away as you can check over the map. Hardly. It will take like 4 hours to cover this. And if you keep all the stuff ready to be moved so the move.
+Speaker B: Is completed easily in the less so around 650. Yeah, yeah. Okay. Yeah. All right. Put that in.
+Speaker A: Okay. Just allow me a sec. Okay. Can you quickly help me with the pickup and the drop off address? The exact pickup and the drop off.
+Speaker B: So 15 make maki double t. I close in turdin.
+Speaker A: Okay.
+Speaker B: Going to match rather than stir. Going to 20 challenger c h a l l e n g e r circuit in Cremon Eternat.
+Speaker A: Yeah, I got you. Thank you for that. I would like to confirm that we have a parking space available to park a truck. Like four car park space is required. Sorry. The two car park space is required to park a four and a half ton truck.
+Speaker B: Insured and easy. The other one just has to be on the street, I think.
+Speaker A: Okay. Like if we are having a street parking, just a two car park space is required. That's fine if you are having a legal car park space so we can park over there. Not an issue. And I would like to confirm that who is going to make the final payment on the job day? You are the one?
+Speaker B: Yes. Yes.
+Speaker A: Okay. That will be fantastic. And it's all crown to ground. And what's your last name? John.
+Speaker B: J for goat unn finale.
+Speaker A: Okay, I got you. Just allow me a sec. Okay. I will send you one confirmation email over your email address along with a text on the number. And if you require any kind of changes in your booking and you can let me know. And you have discussed the prizes with Claire already or you want me to revise all the prizes to you?
+Speaker B: No, that's okay. It was just around 650, wasn't it?
+Speaker A: Sorry?
+Speaker B: With an extra. So it's about 100 and it's about 650. Yeah, if it's 4 hours it's about 650 all up.
+Speaker A: Just allow me one sec, let me check that for you. I will revise the prices. It's for two men and four and a half ton truck. 120 is the Ali price. Okay. And 1 hour is the call out fee. On the top of that for 120 only and 50 for the shares like the fuel charges in all total for the very 1st 1 hour you end up paying $290. 290. After that you just have to add $60 every half an hour. These are the price?
+Speaker B: Yes. Okay. So can you tell me how much that would be for 4 hours? All up?
+Speaker A: Yeah, just a minute. Yeah, it comes to 650 only for the 4 hours.
+Speaker B: Yeah. Yeah. Cool. Okay.
+Speaker A: And like as I can check here, you haven't mentioned the list of items we are moving. Like just to confirm that it's. We are not moving any heavy, awkward item. Like a piano.
+Speaker B: Yes.
+Speaker A: Correct.
+Speaker B: Yes. No, I was going to ask you about. Yes, the piano. I do have piano.
+Speaker A: Okay. Like you are having a piano with you. It's upright or a digital piano?
+Speaker B: Upright.
+Speaker A: It's upright piano. It's on the wheels.
+Speaker B: Yeah. Yes, yes.
+Speaker A: Somewhere on the wheels for that. We do charge like hundred dollar extra to move a piano because they're like professional movers will be sent to move a piano as well. They didn't carry a separate like a trolley to move the piano because it's delicate item. So it will be hundred dollar extra to move the piano from ground to ground and the special movement will be sent for that. Okay. And I will update this in your booking. And like we are having five beds and the mattress. Correct.
+Speaker B: Five bedrooms. What, sorry?
+Speaker A: The five beds and the mattress, dining table, couches, items we are.
+Speaker B: It'll be four. No, it won't even be full. Yeah, it'll be four beds. Four beds.
+Speaker A: Okay. Four beds not an issue. So like rest of the all basic stuff of a five bedroom house, correct.
+Speaker B: Yeah. Like there's two cabinets okay, I got you.
+Speaker A: And it's all confirmed. All good to go. From my end, I will send you one confirmation email over your email address. Pay the movers by using the card or cash on the job. It's all confirmed for my.
+Speaker B: Yeah. And what day did I. What day do I say? They said a Monday or the Tuesday. What?
+Speaker A: Yeah, I forgot to tell that. Just allow me a sec. Yeah. Quickly help me with the date and the. Then I can help you with the slots, like closer to what time you require. The movies.
+Speaker B: Actually, can I say the Tuesday?
+Speaker A: Yeah, Houston, only just a minute. Okay. On that day we are having three slots with us. One in the early morning, seven to nine. Next one is ten to two and the last is two to six. You can give your preference.
+Speaker B: Let's get ten to two.
+Speaker A: Okay. On the 24 September that is a Tuesday, movers will ring you 30 minutes prior before like ten. They will call you and tell you that they are reaching at your point and you can just keep all the stuff ready to be moved before the movers arrive. Okay? Yeah.
+Speaker B: Okay.
+Speaker A: All right, this is all confirmed. So thank you for contacting CBD movers. You are talking to Tracy. Have a lovely day. You will quickly receive one email of the confirmation over your email address with the text.
+Speaker B: Great. Thank you, Tracy. I appreciate it.
+Speaker A: Not an issue. Thank you. Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Tracy',
+    start: 15094,
+    end: 15422
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD News',
+    start: 15750,
+    end: 16574
+  },
+  { entity_type: 'time', text: '03:00', start: 29276, end: 29820 },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 81174,
+    end: 81526
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 84278,
+    end: 84686
+  },
+  {
+    entity_type: 'duration',
+    text: 'four to 5 hours',
+    start: 84982,
+    end: 85870
+  },
+  {
+    entity_type: 'duration',
+    text: 'four to 5 hours',
+    start: 98990,
+    end: 99910
+  },
+  {
+    entity_type: 'duration',
+    text: '15 minutes',
+    start: 104750,
+    end: 105430
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 108670,
+    end: 109214
+  },
+  { entity_type: 'time', text: '650', start: 117322, end: 118390 },
+  {
+    entity_type: 'location',
+    text: '15 make maki double t',
+    start: 138218,
+    end: 141674
+  },
+  {
+    entity_type: 'location',
+    text: 'turdin',
+    start: 146964,
+    end: 147760
+  },
+  {
+    entity_type: 'event',
+    text: '20 challenger c h a l l e n g e r circuit',
+    start: 155540,
+    end: 165040
+  },
+  {
+    entity_type: 'location',
+    text: 'Cremon Eternat',
+    start: 166148,
+    end: 167832
+  },
+  {
+    entity_type: 'person_name',
+    text: 'John',
+    start: 213690,
+    end: 214170
+  },
+  {
+    entity_type: 'person_name',
+    text: 'J for goat unn finale',
+    start: 214250,
+    end: 216230
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Claire',
+    start: 237588,
+    end: 237996
+  },
+  { entity_type: 'time', text: '650', start: 243788, end: 244220 },
+  {
+    entity_type: 'money_amount',
+    text: '100',
+    start: 248616,
+    end: 248896
+  },
+  {
+    entity_type: 'money_amount',
+    text: '650',
+    start: 249528,
+    end: 250248
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 250776,
+    end: 251200
+  },
+  {
+    entity_type: 'money_amount',
+    text: '650',
+    start: 251672,
+    end: 252320
+  },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 260552,
+    end: 261208
+  },
+  {
+    entity_type: 'organization',
+    text: 'Ali',
+    start: 261616,
+    end: 262000
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 263440,
+    end: 263856
+  },
+  { entity_type: 'duration', text: '120', start: 266008, end: 266576 },
+  {
+    entity_type: 'money_amount',
+    text: '50',
+    start: 267328,
+    end: 267688
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 272024,
+    end: 272504
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$290',
+    start: 273360,
+    end: 274672
+  },
+  {
+    entity_type: 'money_amount',
+    text: '290',
+    start: 274736,
+    end: 275580
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 277670,
+    end: 278366
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 278902,
+    end: 279930
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 284166,
+    end: 284622
+  },
+  {
+    entity_type: 'money_amount',
+    text: '650',
+    start: 291558,
+    end: 292486
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 293094,
+    end: 293718
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'hundred dollar',
+    start: 327752,
+    end: 328408
+  },
+  {
+    entity_type: 'occupation',
+    text: 'professional movers',
+    start: 330680,
+    end: 331592
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'hundred dollar',
+    start: 342148,
+    end: 342748
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 390646,
+    end: 391046
+  },
+  { entity_type: 'duration', text: 'day', start: 396486, end: 396622 },
+  { entity_type: 'duration', text: 'day', start: 397206, end: 397318 },
+  {
+    entity_type: 'location',
+    text: 'Houston',
+    start: 415360,
+    end: 415912
+  },
+  { entity_type: 'time', text: 'seven', start: 421160, end: 421424 },
+  { entity_type: 'time', text: 'nine', start: 421688, end: 421952 },
+  { entity_type: 'time', text: 'ten', start: 422648, end: 422816 },
+  { entity_type: 'time', text: 'two', start: 423048, end: 423456 },
+  { entity_type: 'time', text: 'two', start: 424448, end: 424616 },
+  { entity_type: 'time', text: 'six', start: 424848, end: 425160 },
+  { entity_type: 'time', text: 'ten', start: 431400, end: 431712 },
+  { entity_type: 'time', text: 'two', start: 431928, end: 432500 },
+  {
+    entity_type: 'date',
+    text: '24 September',
+    start: 434088,
+    end: 435376
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 436560,
+    end: 437056
+  },
+  {
+    entity_type: 'duration',
+    text: '30 minutes',
+    start: 438144,
+    end: 438888
+  },
+  { entity_type: 'time', text: 'ten', start: 440544, end: 440888 },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 448384,
+    end: 448776
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD movers',
+    start: 454168,
+    end: 455040
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Tracy',
+    start: 455808,
+    end: 456136
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Tracy',
+    start: 462664,
+    end: 462928
+  }
+]
+
+-ID of RECORDING:----------------
+
+162413_61417277186_14539_121095
+
+-Utterances:----------------
+
+Speaker A: Hello?
+Speaker B: Hi, Max. This is June from CBD Movers customer service team. How are you? Yes, do apologize to call you at this time. But Max, I just want to inform you that we haven't received the payment of $100 yet in our account. So request you to. Can you share the receipt of the screenshot on our email address?
+Speaker A: Please say that again. You haven't received $100? Is that what you're saying?
+Speaker B: Yes.
+Speaker A: Well, you. Well, I can tell you that you have. That was sent and I've got the details in front of me that was sent when I booked the. I'm not giving you another hundred dollars.
+Speaker B: No, I'm not asking you for that. I'm just requesting if you can share the screenshot or the payment received to us.
+Speaker A: What would you like to do? Share the screen. How do you mean?
+Speaker B: Yes, share the receipt of the payment or if you can take any screenshot.
+Speaker A: Oh, yeah, sure. Yeah, yeah. The receipt number is n 2916.
+Speaker B: Just a moment.
+Speaker A: N 2916.
+Speaker B: Yes.
+Speaker A: 463. Four six three double 096-0096.
+Speaker B: And is it a.
+Speaker A: Now, now what you need to. I beg your pardon?
+Speaker B: Is it a BP or bank transfer?
+Speaker A: No, electronic transfer into the following. Your account of ANZ. The BSB is 0132 double nine. That's your BSB. And the account number was four six double a triple. Triple seven. Right. Four six triple 710 87.
+Speaker B: I think that is correct.
+Speaker A: Well, if it's correct. If it's. Yeah. Four six triple seven, not double seven. Four six triple 710 87. If that is correct, I don't owe you anything. But what you owe me. What you owe me is a receipt. I need a receipt for the $240 altogether.
+Speaker B: Yes, sure.
+Speaker A: Did you hear me?
+Speaker B: Yes. Yes, I have heard that. Definitely. We are going to show you this, the invoice, okay. Of the full payment. But we are just waiting for this hundred dollars to reflect in our account. After that, we are going to send you the invoice for the same.
+Speaker A: Thank you. Thank you. It might take three days till it goes in there, but I sent it. When did you guys come? I sent it. What's today? Wednesday? Monday. I sent it Monday. So it might be three days.
+Speaker B: Yes, we'll wait for that. But I. It's not possible for you to share us the receipt of this payment. Hundred dollars if I give you the email address.
+Speaker A: I just gave it to you on the phone.
+Speaker B: Yes, you have given me the number. I'll share that to the team. Okay. And we'll try to track the payment by this.
+Speaker A: Right. I suggest wait 24 hours. And I'll come up your account.
+Speaker B: Okay. And it is on your name only, Max, right?
+Speaker A: Yes. Maxing out? Yes.
+Speaker B: Okay, fine.
+Speaker A: Once you get it. Once you. Once you get it. Once it comes into your account, which is much, really. Tomorrow, please send me a full receipt. Sure, sure.
+Speaker B: Definitely. We are going to do that.
+Speaker A: Thank you so much.
+Speaker B: Okay. Thank you, Max. Thank you for choosing CBT move. You are second to join. Bye. Thanks.
+Speaker A: Bye.
+
+-Entity Detection :----------------
+
+[
+  { entity_type: 'person_name', text: 'Max', start: 17718, end: 17950 },
+  {
+    entity_type: 'person_name',
+    text: 'June',
+    start: 18286,
+    end: 18494
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD Movers customer service team',
+    start: 18790,
+    end: 20470
+  },
+  { entity_type: 'person_name', text: 'Max', start: 26446, end: 26742 },
+  {
+    entity_type: 'money_amount',
+    text: '$100',
+    start: 29662,
+    end: 30270
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$100',
+    start: 39946,
+    end: 40594
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'hundred dollars',
+    start: 55554,
+    end: 56430
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'n 2916',
+    start: 77654,
+    end: 80410
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'N 2916',
+    start: 82254,
+    end: 86570
+  },
+  {
+    entity_type: 'number_sequence',
+    text: '463',
+    start: 88190,
+    end: 89530
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'Four six three double 096-0096',
+    start: 90090,
+    end: 97178
+  },
+  {
+    entity_type: 'organization',
+    text: 'ANZ',
+    start: 108922,
+    end: 109830
+  },
+  {
+    entity_type: 'organization',
+    text: 'BSB',
+    start: 110466,
+    end: 111058
+  },
+  {
+    entity_type: 'banking_information',
+    text: '0132 double nine',
+    start: 111434,
+    end: 114106
+  },
+  {
+    entity_type: 'organization',
+    text: 'BSB',
+    start: 115490,
+    end: 116258
+  },
+  {
+    entity_type: 'banking_information',
+    text: 'four six',
+    start: 117722,
+    end: 118830
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'double a triple',
+    start: 119380,
+    end: 120484
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'Triple seven',
+    start: 120532,
+    end: 121560
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'Four six triple 710 87',
+    start: 123100,
+    end: 126080
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'Four six triple seven',
+    start: 135980,
+    end: 137100
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'double seven',
+    start: 137316,
+    end: 137756
+  },
+  {
+    entity_type: 'number_sequence',
+    text: 'Four six triple 710 87',
+    start: 137788,
+    end: 140348
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$240',
+    start: 149614,
+    end: 151262
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'hundred dollars',
+    start: 164742,
+    end: 165430
+  },
+  {
+    entity_type: 'duration',
+    text: 'three days',
+    start: 172160,
+    end: 172576
+  },
+  {
+    entity_type: 'duration',
+    text: 'three days',
+    start: 182400,
+    end: 183220
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'Hundred dollars',
+    start: 190808,
+    end: 191688
+  },
+  {
+    entity_type: 'duration',
+    text: '24 hours',
+    start: 206720,
+    end: 207312
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Max',
+    start: 211528,
+    end: 211872
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Max',
+    start: 230154,
+    end: 230418
+  },
+  {
+    entity_type: 'medical_process',
+    text: 'CBT move',
+    start: 231258,
+    end: 231938
+  }
+]
+
+-ID of RECORDING:----------------
+
+175241_61468839716_14539_121037
+
+-Utterances:----------------
+
+Speaker A: For being online. Your call has been transferred to me. Clear this site.
+Speaker B: Hello.
+Speaker A: Hi. How are you today?
+Speaker B: I'm good, thanks. How are you?
+Speaker A: Yeah, I'm also good. So you made online inquiry that you're looking for the services, right?
+Speaker B: Yes. So I spoke to Zoe already and Zoe sent me a quote. Now I'm just wanting to find out basically if you guys can, because I got another quote from someone else. And this quote was actually a lot better than what your quote was. But I'm wanting to know if you guys are able to beat that and if you're able to accommodate the time and day that I'm looking for.
+Speaker A: Sure we can. You need the services on 20 September, right?
+Speaker B: If I actually would prefer it tomorrow. If.
+Speaker A: If possible, please allow me just 1 minute. I can check it for you for tomorrow. That's not a problem. Okay. Just. I need to confirm what are the prices you are getting from another company so that I can check if I can do something better.
+Speaker B: Sure. So would you like me to forward the quote from that other company or what would you like to do?
+Speaker A: Yeah, you can just give me an idea. How much would you.
+Speaker B: $417.45. And that's based on a two hour call out.
+Speaker A: But we are searching only half an hour call out. Right.
+Speaker B: I'm sorry, we are searching only half.
+Speaker A: An hour call out.
+Speaker B: Yes, but your quote came in a lot higher than what they had given me. So when I spoke to Zoe, your quote was originally for an hour and a half. It was $380 for two. For 2 hours. It was $445 for two and a half hours. It was $510. So the other company charges in 15 minutes increments whereas you guys charge half hourly. And yeah, they gave me 2 hours for $417.45. That was the title.
+Speaker A: Not a problem. I can check. Okay, firstly, let me just check the availability for tomorrow. Then I can, you know, check if you can just over the call, send me the quotation in writing. Then I can check the prices. Okay. Online as well. Do you have the quotation in writing?
+Speaker B: Where would you like me to? I do, yes. Where would you like me to send it?
+Speaker A: You know, we have sent you an email. You can just reply me back on that same email.
+Speaker B: Let me just see if I can find the email. Sure. I can't actually see that email. 1 second. Yeah, unfortunately I can't see the email, but I got text messages and stuff from Zoe and I also got a WhatsApp message from Zoe too. So would you like me to send it via.
+Speaker A: You can send it to me on WhatsApp. You can. You can send it to me on WhatsApp.
+Speaker B: Okay, so add it to the WhatsApp chat that's in there now.
+Speaker A: Yeah, you can send it to me. I can check my email availability for tomorrow. May I please Drukol on hold for 1 minute?
+Speaker B: Yeah, absolutely.
+Speaker A: Thank you. Thank you so much for being online. Are you there?
+Speaker B: Yes, no worries.
+Speaker A: Yeah, so I have set the availability for tomorrow. We can arrange someone tomorrow between 10:00 a.m. to 02:00 p.m. slot.
+Speaker B: I'm not available until midday tomorrow.
+Speaker A: So when you will be available from midday onwards? Like after two?
+Speaker B: At 12:00? Midday?
+Speaker A: Midday. Okay. Then I can do one thing. I can make the preferable timing nearby. 12:00.
+Speaker B: Okay. Not before that. I would be available before that.
+Speaker A: We'll make a node. Not a problem. Okay. And the best prices I can do for you is that the minimum I can make it for you. 120 instead of 130. This is the best I can do. Instead of $65 call out. You can just pay us $60.
+Speaker B: So what will your total be on a two hour based job?
+Speaker A: Yeah. Let's suppose if the job take 2 hours to complete. Right. So 120 into 240 plus 60 is the call out and 120 is for the sale total, it would be 420. And the company, you know the company. You are getting caught from another company. They are charging you two hour call out before. And the remaining amount is 418. Right. So probably it's gonna cost you expenses rather than my prices. I'm charging you.
+Speaker B: They're charging me a 45 minutes call out.
+Speaker A: They have mentioned if you can check the quotation or, you know, on your. On your mobile phone or on your system. They mentioned we need 2 hours call outdeme is in advance, right? On the job day, you have to pay 470, which is the remaining amount. I'm giving you 420 in total.
+Speaker B: Yes, their total was 417.
+Speaker A: That's the remaining.
+Speaker B: I already checked with them yet. No, no, no. There is no remaining balance. That's the actual total. 417. I clarified that. So they initially charged me 470 or something like that. And when I call them and spoke to them, they gave me a 45 minutes call at fee and reduced it down to a total of 400. 1745. Based on a two hour job. That's why I'm asking you. Yeah, based on a two hour job. What can you. That's what I'm asking.
+Speaker A: No, return a quotation if you can check if you. You know, they are saying over the course this thing and they are mentioning different thing on, you know, quotation in writing, they mentioned a two hour call out fee required for the deposit to confirm the booking and amount is 417.45 after pay. That means you have to pay 417 after pay. After the pay of call out, you have to pay 417. That's the remaining amount. Please check the quotation again.
+Speaker B: Okay. Well, I asked them if there's any additional fees and they said no. So they told me I wouldn't be paying anything more than that over the phone. But anyway, that's beside the point. Do you guys offer afterpay or not?
+Speaker A: No, we don't charge you afterpay. We are charging you 420 for the two hour job. Right?
+Speaker B: Do you? No. I'm asking you a different question. Your payment option is your paid. Do you have afterpay as a payment option? Because Zoe said you did and I'm just wanting to clarify that with you. Yeah.
+Speaker A: If you want to pay the in whole, you know, payment on the day. Yeah, you can use cash card. Even the team carry uppers machine along with them.
+Speaker B: Okay. I'm asking if you've got afterpay as an option. Do you understand my question? Because I don't think you understand my question. Do you know what Afterpay is?
+Speaker A: Yeah, let me just check if you know, Afterpay is available. Allow me 1 minute.
+Speaker B: Thank you. Thank you very much.
+Speaker A: Hi, are you there?
+Speaker B: Yes.
+Speaker A: Yeah, I, you know, checked with my team. After peace option is not available. I'm sorry.
+Speaker B: It's not available. Okay.
+Speaker A: No.
+Speaker B: All right. Could you just send me the quote please? For what you've given me to my email address.
+Speaker A: Sure, I can. I can send you each or everything in writing again. But in any case, if you need the services only for tomorrow, please try to contact me as soon as possible so that I can resolve the slot for you.
+Speaker B: I appreciate that. Thank you.
+Speaker A: Thank you so much. Have a good day. Bye bye.
+Speaker B: You too.
+Speaker A: Bye.
+
+-Entity Detection :----------------
+
+[
+  { entity_type: 'person_name', text: 'Zoe', start: 20246, end: 20566 },
+  { entity_type: 'person_name', text: 'Zoe', start: 21318, end: 21694 },
+  { entity_type: 'duration', text: 'day', start: 45068, end: 45260 },
+  {
+    entity_type: 'date',
+    text: '20 September',
+    start: 49588,
+    end: 50548
+  },
+  { entity_type: 'duration', text: '1', start: 59232, end: 59392 },
+  {
+    entity_type: 'money_amount',
+    text: '$417.45',
+    start: 81040,
+    end: 83700
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 85452,
+    end: 85932
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 89380,
+    end: 89876
+  },
+  {
+    entity_type: 'duration',
+    text: 'half. An hour',
+    start: 95124,
+    end: 95668
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Zoe',
+    start: 105580,
+    end: 106500
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour and a half',
+    start: 112910,
+    end: 113990
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$380',
+    start: 114398,
+    end: 116134
+  },
+  { entity_type: 'duration', text: 'two', start: 116670, end: 116990 },
+  {
+    entity_type: 'duration',
+    text: '2 hours',
+    start: 117350,
+    end: 117918
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$445',
+    start: 118390,
+    end: 120410
+  },
+  {
+    entity_type: 'duration',
+    text: 'two and a half hours',
+    start: 121590,
+    end: 122766
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$510',
+    start: 123198,
+    end: 124970
+  },
+  {
+    entity_type: 'duration',
+    text: '15 minutes',
+    start: 128310,
+    end: 129070
+  },
+  {
+    entity_type: 'duration',
+    text: '2 hours',
+    start: 135198,
+    end: 135734
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$417.45',
+    start: 135998,
+    end: 138330
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Zoe',
+    start: 189128,
+    end: 189520
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Zoe',
+    start: 191256,
+    end: 191576
+  },
+  {
+    entity_type: 'duration',
+    text: '1 minute',
+    start: 217048,
+    end: 217860
+  },
+  {
+    entity_type: 'time',
+    text: '10:00 a.m',
+    start: 432794,
+    end: 433538
+  },
+  {
+    entity_type: 'time',
+    text: '02:00 p.m',
+    start: 433962,
+    end: 434394
+  },
+  { entity_type: 'time', text: 'midday', start: 440666, end: 441378 },
+  { entity_type: 'time', text: 'midday', start: 447554, end: 447938 },
+  { entity_type: 'time', text: 'two', start: 450292, end: 450880 },
+  { entity_type: 'time', text: '12:00', start: 452860, end: 453708 },
+  { entity_type: 'time', text: 'Midday', start: 453844, end: 454720 },
+  { entity_type: 'time', text: 'Midday', start: 455100, end: 455692 },
+  { entity_type: 'time', text: '12:00', start: 459260, end: 460280 },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 472876,
+    end: 473508
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 474116,
+    end: 474750
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 477530,
+    end: 478418
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 480050,
+    end: 481030
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 485146,
+    end: 486058
+  },
+  {
+    entity_type: 'duration',
+    text: '2 hours',
+    start: 491490,
+    end: 491930
+  },
+  { entity_type: 'time', text: '120', start: 493426, end: 493938 },
+  { entity_type: 'time', text: '240', start: 494218, end: 494818 },
+  {
+    entity_type: 'money_amount',
+    text: '60',
+    start: 495314,
+    end: 495626
+  },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 496722,
+    end: 497258
+  },
+  {
+    entity_type: 'money_amount',
+    text: '420',
+    start: 499586,
+    end: 500430
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 507898,
+    end: 508354
+  },
+  {
+    entity_type: 'money_amount',
+    text: '418',
+    start: 510458,
+    end: 511290
+  },
+  {
+    entity_type: 'duration',
+    text: '45 minutes',
+    start: 519874,
+    end: 520586
+  },
+  {
+    entity_type: 'duration',
+    text: '2 hours',
+    start: 529282,
+    end: 529850
+  },
+  {
+    entity_type: 'money_amount',
+    text: '470',
+    start: 534572,
+    end: 535932
+  },
+  {
+    entity_type: 'money_amount',
+    text: '420',
+    start: 538764,
+    end: 539380
+  },
+  {
+    entity_type: 'money_amount',
+    text: '417',
+    start: 543460,
+    end: 544320
+  },
+  {
+    entity_type: 'money_amount',
+    text: '417',
+    start: 552012,
+    end: 552852
+  },
+  {
+    entity_type: 'money_amount',
+    text: '470',
+    start: 556428,
+    end: 558316
+  },
+  {
+    entity_type: 'duration',
+    text: '45 minutes',
+    start: 563516,
+    end: 564172
+  },
+  {
+    entity_type: 'money_amount',
+    text: '400',
+    start: 566700,
+    end: 567052
+  },
+  {
+    entity_type: 'money_amount',
+    text: '1745',
+    start: 567076,
+    end: 568932
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 569940,
+    end: 570564
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 573756,
+    end: 574220
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 588126,
+    end: 588590
+  },
+  {
+    entity_type: 'money_amount',
+    text: '417.45',
+    start: 593478,
+    end: 595494
+  },
+  {
+    entity_type: 'money_amount',
+    text: '417',
+    start: 597598,
+    end: 598510
+  },
+  {
+    entity_type: 'money_amount',
+    text: '417',
+    start: 601806,
+    end: 602670
+  },
+  {
+    entity_type: 'money_amount',
+    text: '420',
+    start: 627636,
+    end: 628412
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 629068,
+    end: 629564
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Zoe',
+    start: 640828,
+    end: 641220
+  }
+]
+
+-ID of RECORDING:----------------
+
+184604_61418899323_14539_121052
+
+-Utterances:----------------
+
+Speaker A: Thank you for calling CBD movers. My name is Tracy. How can I help you, mister?
+Speaker B: Richard Lord here. Tracy, did you.
+Speaker A: Okay, okay, okay. Yeah. Your call has been transferred to me. Not an issue. Richard, we have received your email that you are looking for the removal of services on the 27 September, correct?
+Speaker B: Yeah. Next Friday. Yep.
+Speaker A: Okay. Yeah, I will quickly help you with the prices. So may I know that how many bedroom house we are planning to move? Can you quickly help me with a list of bulky items?
+Speaker B: One bedroom.
+Speaker A: Okay, so it's a one bedroom stuff. Can you quickly help me with the list of items like the heavy bulky items only.
+Speaker B: Bed chest, queen size bed, chest of drawers, lounge, suite, modular lounge, suite, 55 inch tv, probably ten cardboard boxes.
+Speaker A: Okay. Okay. So apart from these items, are we planning to move any heavy, awkward item like a piano, pool table, marble top table or any pot plants? No, nothing like that. I got you. And we are moving the stuff ground to ground or we have to go upstairs and downstairs to move the stuff.
+Speaker B: You're going from a high set timber house upstairs into a two level townhouse. There'll be some things that have to go upstairs. When you reach the other end, there will be a bed.
+Speaker A: I didn't like catch that. At the pickup property, we have to use the stairs. And at the drop off we are having the elevator access. This you are fine.
+Speaker B: Pick up is stairs, drop off. It will be some stairs involved.
+Speaker A: Okay.
+Speaker B: It will be some. Some items that have stairs and some nothing.
+Speaker A: Okay. As per me, like at the pickup point, there are one flight of chair, like ten to 15 steps to go up and down. And at the other end we are having just few steps to go up, correct?
+Speaker B: No, at the other end, 50% of the things will be going up 15 steps.
+Speaker A: Okay. Like at both the ends we are having one, one flight of stairs each, correct. Like 15 steps at the pickup, 15 at the drop off.
+Speaker B: No, I just said before that at the drop off, half of the things, half of the things will have. Half of the things will be on the ground level and the other half will have to go upstairs.
+Speaker A: Yeah, but half of the items, we have to go upstairs, we have to use the stairs. In that case, that I am asking that like ten to 15 steps. Just. We have to go upstairs and downstairs to move the like items. Half of the items. This I am saying.
+Speaker B: Yes, that's wrong.
+Speaker A: Okay, I got you. So let us quickly discuss the prices for your move. We are offering you the service of two professional and train movers with four and a half ton trunk truck. I am offering you is having a hydraulic tailgate lift ad to share with you. It's all inclusive of GST and insurance. By any chance any damage happens it will cover under the insurance policy. We do charge on the hourly basis. Prices are only 130 per hour. 130. Along with that there is a half an hour call out fee on the top of that for the movers to return back from drop off to the base location. It's a one time charge, not charging you depot to depot. Movers will start the clock when they arrive at your property and they will stop their talk when they stop unloading the last affair, the destination property. Only 1 hour is going to be minimum. No two 3 hours are there. Let's suppose your work takes only 1 hour. You only for that time frame as movers have to go upstairs and downstairs to move the items. You just have to pay $30 per flight upstairs in all total. Like we are having two flight of cheers. You end up paying only $60 in all total for these years. It's a one time charge. Doesn't matter. Movers are going one time, two times or three times movers will. You have to pay only one time to the movers and I will give you a ballpark figure for that. Let's suppose your work takes only 1 hour to complete. You end up paying $255 in all totals for the very 1st 1 hour, which is minimum 255 if it goes beyond 1 hour. Just add $65 every half an hour. These all about the prizes. And on the job day, if you require any kind of disassembling or assembling of the beds, movers to it completely free for you. And we are available on the 27 September 3 slots. Are there I one in the early morning seven to nine. Next is ten to two and the last is two to six. You can give your preference.
+Speaker B: Right. So just. I just have a couple of questions. So you said it was $130 an hour for the first hour and that's inclusive of GST and insurance? Yeah. So includes GST and insurance and then it's 65. $65 per half per half hour after that. So if it takes 2 hours because it's. And the time starts when they arrive and it finishes. When does it finish?
+Speaker A: Yeah, they stop. When they stop unloading the last stuff at the destination point, they stop the clock.
+Speaker B: Right, but you said there was half an hour extra for something. What does that mean?
+Speaker A: No, no, it's. I will tell you like it's 130 hourly price, 130 for the steel charges. Like movers are going up and down to move the items, 65 for the call out fee for the movers to return back from drop off to the depot. These are the prices.
+Speaker B: Yeah, hang on, hang on, hang on. Don't rush. So that $65 is the question that I was. That's what I wanted to know. So therefore, if it was therefore if it's 2 hours, it'd be 130 and 130 and 60 and 65, wouldn't it?
+Speaker A: Correct.
+Speaker B: Yep. Okay. All right.
+Speaker A: Yeah. And if you like, want more clarity, you can open the email. I have sent you an email over your email address. What I have discussed right now with you. You can open it right now over the call only on the email address I am having with me.
+Speaker B: Yep. Okay. All right.
+Speaker A: Yeah. Have you received the email?
+Speaker B: Yes, I have.
+Speaker A: Yeah. You can open that and check the prices. What I have discussed right now with you.
+Speaker B: Yes. Okay. Yep. All right.
+Speaker A: Yes, these are the prices. And on the 27th we are available to cover this job. You can give your preference like closer to what time you require the movers.
+Speaker B: I will do 10:00 a.m. okay.
+Speaker A: Like 10:00 a.m. to two. Yeah, we are having that slot available with us. And can I like book the services for 27 September for you because between ten to two.
+Speaker B: Yes.
+Speaker A: Can you help me with your exact pickup and the drop off please?
+Speaker B: Exact pickup is 59 Reuben Street. Reuben at Stafford.
+Speaker A: Yep. Going to.
+Speaker B: Unit 46 75 out look place at Durac. Durac.
+Speaker A: Okay. And would like to confirm that we are having a parking space available under the radius of 50 meters walking distance. Just a two car park space is required.
+Speaker B: Yes.
+Speaker A: Okay. That will be perfect. And on the job, the movers carry an aspose machine with them. You can swipe the card to the movers on that machine or you can pay cash to the movers as well. It's your choice and I am going to book the services for you. You will receive one confirmation email over your email address on the 27th between ten to two. And if you require any kind of change, change in the slot or timings or any date change, ring me back freely. I will assist you with the same. And who. And you are the one who is going to pay to the movers on the job day? Yep, that will be perfectly fine. And make sure that all your stuff is ready to move before the movers arrive at your point. So the movers consume the less time at your property. And make sure that like the stairs are also enough wide to move the items. They are in a fight. Are you there?
+Speaker B: Yeah, I'm here. Yep.
+Speaker A: Yeah, I'm saying that stairs are enough wide. Like the stuff easily get fit into that. Correct? It was not an issue.
+Speaker B: I'm sorry, I can't understand what you're saying.
+Speaker A: I'm saying that this chair is like we have to go up and down to move the items. So the stairs are narrow. Like we can easily go up and down through the.
+Speaker B: Yes, we can.
+Speaker A: Okay, that will be perfect. So it's all good to go from my end. Anything else I can help you out with?
+Speaker B: No, that's fine. I'll just need a contact number.
+Speaker A: Okay. Like the contact number of our company. Correct.
+Speaker B: Yes.
+Speaker A: Yeah. What I will do, I will quickly send you one text and an email over your email address and the in the text like contact number and all the things are mentioned. Okay. You can reach back using that.
+Speaker B: Okay, no worries.
+Speaker A: Yeah. Yeah. Thank you, Richard, for choosing CBD News. You are talking to Tracy. Have a lovely day. Bye bye.
+Speaker B: Thank you. Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'organization',
+    text: 'CBD movers',
+    start: 2742,
+    end: 3670
+  },
+  { entity_type: 'person_name', text: 'Tracy', start: 4238, end: 4638 },
+  {
+    entity_type: 'person_name',
+    text: 'Richard Lord',
+    start: 8078,
+    end: 8686
+  },
+  { entity_type: 'person_name', text: 'Tracy', start: 8918, end: 9366 },
+  {
+    entity_type: 'person_name',
+    text: 'Richard',
+    start: 14766,
+    end: 15110
+  },
+  {
+    entity_type: 'date',
+    text: '27 September',
+    start: 19406,
+    end: 20718
+  },
+  { entity_type: 'drug', text: 'pot', start: 80428, end: 80668 },
+  {
+    entity_type: 'occupation',
+    text: 'train movers',
+    start: 206758,
+    end: 207486
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 231608,
+    end: 232680
+  },
+  { entity_type: 'duration', text: 'hour', start: 233072, end: 233328 },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 233384,
+    end: 234152
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 236560,
+    end: 237248
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 239616,
+    end: 240160
+  },
+  {
+    entity_type: 'occupation',
+    text: 'Movers',
+    start: 247820,
+    end: 248372
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 257300,
+    end: 257732
+  },
+  {
+    entity_type: 'duration',
+    text: 'two 3 hours',
+    start: 259252,
+    end: 259980
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 262092,
+    end: 262804
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 266284,
+    end: 266740
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$30',
+    start: 271380,
+    end: 272108
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 277920,
+    end: 278688
+  },
+  {
+    entity_type: 'occupation',
+    text: 'Movers',
+    start: 284024,
+    end: 284712
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 287640,
+    end: 288176
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 291016,
+    end: 291456
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 295592,
+    end: 296000
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$255',
+    start: 298312,
+    end: 300024
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 302438,
+    end: 302950
+  },
+  {
+    entity_type: 'money_amount',
+    text: '255',
+    start: 303926,
+    end: 305126
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 306526,
+    end: 307278
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 308486,
+    end: 309566
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 310294,
+    end: 311370
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 319758,
+    end: 320222
+  },
+  {
+    entity_type: 'date',
+    text: '27 September 3',
+    start: 325766,
+    end: 327974
+  },
+  {
+    entity_type: 'time',
+    text: 'one in the early morning',
+    start: 329470,
+    end: 330660
+  },
+  { entity_type: 'time', text: 'seven', start: 330740, end: 331028 },
+  { entity_type: 'time', text: 'nine', start: 331340, end: 331900 },
+  { entity_type: 'time', text: 'ten', start: 332804, end: 333068 },
+  { entity_type: 'time', text: 'two', start: 333380, end: 333628 },
+  { entity_type: 'time', text: 'two', start: 334500, end: 334676 },
+  { entity_type: 'time', text: 'six', start: 334940, end: 335236 },
+  {
+    entity_type: 'money_amount',
+    text: '$130',
+    start: 343724,
+    end: 346148
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 346204,
+    end: 346908
+  },
+  { entity_type: 'duration', text: 'hour', start: 348228, end: 348840 },
+  {
+    entity_type: 'money_amount',
+    text: '65',
+    start: 360792,
+    end: 361780
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 362200,
+    end: 363600
+  },
+  {
+    entity_type: 'duration',
+    text: 'half hour',
+    start: 365232,
+    end: 365744
+  },
+  {
+    entity_type: 'duration',
+    text: '2 hours',
+    start: 373440,
+    end: 374416
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 395680,
+    end: 396376
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 401144,
+    end: 401840
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 402792,
+    end: 403620
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 406120,
+    end: 406496
+  },
+  {
+    entity_type: 'money_amount',
+    text: '65',
+    start: 409280,
+    end: 410076
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 411868,
+    end: 412300
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 422436,
+    end: 423404
+  },
+  {
+    entity_type: 'duration',
+    text: '2 hours',
+    start: 431868,
+    end: 432404
+  },
+  { entity_type: 'time', text: '130', start: 433340, end: 434436 },
+  { entity_type: 'time', text: '130', start: 435084, end: 435306 },
+  { entity_type: 'time', text: '60', start: 436612, end: 437196 },
+  { entity_type: 'time', text: '65', start: 437796, end: 438548 },
+  { entity_type: 'date', text: '27th', start: 498988, end: 499836 },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 506476,
+    end: 507320
+  },
+  {
+    entity_type: 'time',
+    text: '10:00 a.m',
+    start: 509580,
+    end: 510360
+  },
+  {
+    entity_type: 'time',
+    text: '10:00 a.m',
+    start: 512404,
+    end: 512908
+  },
+  { entity_type: 'time', text: 'two', start: 513220, end: 513800 },
+  {
+    entity_type: 'date',
+    text: '27 September',
+    start: 519620,
+    end: 520852
+  },
+  { entity_type: 'time', text: 'ten', start: 521744, end: 521936 },
+  { entity_type: 'time', text: 'two', start: 522168, end: 522740 },
+  {
+    entity_type: 'location',
+    text: '59 Reuben Street',
+    start: 532880,
+    end: 535340
+  },
+  {
+    entity_type: 'location',
+    text: 'Reuben',
+    start: 535880,
+    end: 538740
+  },
+  {
+    entity_type: 'location',
+    text: 'Stafford',
+    start: 540664,
+    end: 541460
+  },
+  {
+    entity_type: 'location',
+    text: 'Unit 46 75 out look place at Durac',
+    start: 550540,
+    end: 560740
+  },
+  {
+    entity_type: 'location',
+    text: 'Durac',
+    start: 560820,
+    end: 563080
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 586482,
+    end: 587066
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 590946,
+    end: 591322
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 594138,
+    end: 594570
+  },
+  { entity_type: 'date', text: '27th', start: 603738, end: 604450 },
+  { entity_type: 'time', text: 'ten', start: 604858, end: 605114 },
+  { entity_type: 'time', text: 'two', start: 605378, end: 605618 },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 618366,
+    end: 618766
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 628166,
+    end: 628526
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 630286,
+    end: 630670
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Richard',
+    start: 711676,
+    end: 712052
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD News',
+    start: 712788,
+    end: 713564
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Tracy',
+    start: 714364,
+    end: 714780
+  }
+]
+
+-ID of RECORDING:----------------
+
+141938_61411055811_14539_121012
+
+-Utterances:----------------
+
+Speaker A: Hello? Hello, Shijuka?
+Speaker B: Yes.
+Speaker A: Hi, this is Lara from CBD Movers, the moving company. Actually, I had received an email from your end regarding your move. So are you still looking for the move?
+Speaker B: Yes.
+Speaker A: Okay, so is this the best time to talk to you? Great. So tell me, when are you planning for the move by the way?
+Speaker B: Yes, just one person, me. And no furniture. Just one queen bed.
+Speaker A: It's one queen bed. Okay.
+Speaker B: Yeah. And no furniture and kitchen stuff and some clothes.
+Speaker A: Okay.
+Speaker B: Yeah.
+Speaker A: Okay. So kitchen stuff and clothes. You will be packing them in proper boxes, right?
+Speaker B: Yeah. Yeah.
+Speaker A: Okay. And you were, you are also moving mattress?
+Speaker B: Queen mattress, yep, queen mattress and base.
+Speaker A: Okay. And are you also moving any white goods like fridge, washing machine, dryer?
+Speaker B: No, nothing.
+Speaker A: Okay. Nothing. That's fine. No problem. So give me a moment.
+Speaker B: Yeah.
+Speaker A: So fine. And when, when do you want to move, by the way? Any appropriate date? Have you thought of a date?
+Speaker B: Yeah, 14 October.
+Speaker A: Okay, 14 October. No problem. And any preferred time slot you would like to go ahead with? Like, we have three time slots. One is in the morning, 07:00 a.m. to 09:00 a.m. second one is in the afternoon. Sorry, mid morning. That is 10:00 a.m. to 02:00 p.m. and third time slot is 02:00 p.m. to 06:00 p.m. so which one would you like to go ahead with?
+Speaker B: Maybe morning.
+Speaker A: Okay, great. Seven m to 09:00 a.m. no problem. And I also wanted to ask, are there any, are we moving any heavy items like piano, pool table or marble top table?
+Speaker B: No, nothing.
+Speaker A: Okay, great. And one more, one last thing. So approximately how many boxes might have be moving.
+Speaker B: Books? I have big moving back boxes.
+Speaker A: Okay.
+Speaker B: Yes. So maybe four or five.
+Speaker A: Okay, four to five boxes. No problem.
+Speaker B: And no boxing the back.
+Speaker A: I'm sorry, the buck. Sorry.
+Speaker B: No boxes back.
+Speaker A: Okay. Okay. Bags. Okay, no problem. Four to five big bags. Okay, no problem. I got it. Fine. And so are this. Do we have any stairs involved in the pickup and drop off.
+Speaker B: From haymarket? There is a lift and I can book car parking.
+Speaker A: Okay, so at the haymarket you have lift access. Are there any lift timings or we can move anytime?
+Speaker B: Oh yeah, anytime.
+Speaker A: Okay, that's great. And what about the drop of address.
+Speaker B: Where there's no lift?
+Speaker A: Okay.
+Speaker B: And you need the second floor. There is a stairs.
+Speaker A: Okay, so can you tell me how many stairs would be there at the drop off?
+Speaker B: Um, I'm not sure. I've never count.
+Speaker A: Okay, no problem.
+Speaker B: Just normal unit.
+Speaker A: Maybe ten to 15 steps. Just maybe an idea.
+Speaker B: Yeah, maybe. I have no idea.
+Speaker A: Okay, no problem. No problem. So, fine. So can you confirm it maybe in next. We have a lot of time, so you can confirm it any day, right?
+Speaker B: Yeah.
+Speaker A: And I would also like to ask you that I hope that you have proper parking available at both the locations. Suzuka.
+Speaker B: Sorry.
+Speaker A: Passenger parking. Yeah.
+Speaker B: Waverly.
+Speaker A: Yes. Okay, great. So may I know what type of parking do you have at the pickup and drop off? Both.
+Speaker B: Yeah. Yeah.
+Speaker A: Can you tell me what the parking. That means? Do you have a street parking or a driveway parking at the pickup and loading dock or any other type of parking at the drop off? I was just asking that.
+Speaker B: Which one? Which one? Haymarket or Waverley?
+Speaker A: Okay. In Haymarket, do you have. Which type of parking do you have parking?
+Speaker B: The inside building.
+Speaker A: Okay, so it is a kind of basement parking, right?
+Speaker B: Yeah.
+Speaker A: Okay, no problem. And so. And what about the parking at the drop off?
+Speaker B: That means the apartment parking.
+Speaker A: Okay. Apartment parking. So again, that will be kind of driveway, right?
+Speaker B: Yeah.
+Speaker A: Okay, no problem. So, fine. And I hope that the parking is in the radius of 50 meters from your house.
+Speaker B: I'm not sure. I haven't checked.
+Speaker A: Okay, no problem. But at the hay market, approximately, you can tell that it would be in the radius of 50 meters, right from your house.
+Speaker B: Yes.
+Speaker A: Thank you. Thank you so much for confirming that. So, see, I will inform you prior that if, in case there are maybe ten to 15 stairs at the drop of address. Yeah. Okay. So then you will be charged one flight of stairs. Okay. You will be charged for the step. You will be charged for the stairs. Okay. If it is one flight of stairs.
+Speaker B: Sorry, I don't understand.
+Speaker A: Okay, no problem. Okay, I will. I'll explain. You give me a moment. Don't worry. So, just a moment. So, for your move, I have checked the prices and everything. So, for your move, I will be sending you two professional movers and a 4.5 ton truck. And the truck that I'm talking about has a hydraulic tailgate lift at the back, which will be making the loading, unloading safe, secure, easy and quick. And the prices that I'm giving you are all, including GST and insurances and fragile items are not included. So if in case you are moving any delicate or any glass item, any marble item, or any stone items, please bubble wrap it very properly so that there is no problem called at the time of the move. Okay?
+Speaker B: Yeah.
+Speaker A: Great. And so, for you, I will be provide. So, for you, I will be giving you the prices as $120 per hour.
+Speaker B: With a one time, yes, one time.
+Speaker A: With a one time call out fees of $60. That will be half hour call out. Okay. And if there are one flight of stairs, if. Okay. If in case you have one flight of stairs. So for per flight of stairs, we charge $40. Okay. Per flight of stairs. So if in case you have ten to 15 stairs at your pickup, sorry, your drop off address. So you will be charged $40. Okay. But right now you're not sure about it. So I am not adding this amount in your quotation. Okay. The quotation that I'm sending you, I am not adding that thing into it because you are not sure at the moment about it. Okay.
+Speaker B: Yep.
+Speaker A: So the total amount that you will be paying for the first hour is 120 plus 60. That is $180. Okay. And yeah, and after that every half an hour you can just add $60 to this amount. Okay. Yes. And the time will start once the mowers will arrive at your location, that is hay market. Once they will arrive at the haymarket. And the time will stop once they finish unloading all the items at the top of address. Okay. Yeah, great. And so is there. And so if you're okay with, if you're okay with the prices, we can go ahead.
+Speaker B: Just email me please.
+Speaker A: Okay sure. I will be emailing it on your email address. That is, give me a moment. It is Shujuka dot s dot 1225 mail.com.
+Speaker B: Yes, that's correct.
+Speaker A: And the mobile number that you have provided me is 410-5811 yep. So I will be sharing an email quotation email with you on the email address and the quotation id with you on your text message. Okay. So if in case you feel like if you want to go ahead with us, you can just call us and give us the quote id and we will be booking you in. Okay.
+Speaker B: Okay.
+Speaker A: Okay. And if in case you don't receive it in your inbox, please check your spam and junk folder so it might be there. Okay.
+Speaker B: Yes.
+Speaker A: By the way, why are you not booking in right now? But just asking.
+Speaker B: I need to compare other moving company price.
+Speaker A: Okay. Prices. So the price is a concern, right? Yeah, actually I am providing you a 4.5 ton truck basically and it is having a hydraulic tailgate as I told you prior. I am just explaining. It is totally your call. Don't have to worry. But the prices that I am giving you, first of all, the call out fees, it is only for an hour, half hour. My company never charges for the whole trip from base to base. We charge only from the drop of address. That is your drop of address. Yes, it is waverly to our, our base location. That is parameter. So we will be charging accordingly. So we don't charge our customers a lot. Okay. But if, in case you come up with a better better, if you come up with a better quote, you can call us and send the same quote written quote on our email address. The same email address from which you will get the quotation at your email. And we have the policy of beating the price by 10% if the company is of our standard. Okay. So if you come up and if you just share the quote with me, if the companies of our standards, we will be definitely beating the price by 10% and helping you move. Okay, I am sharing, yeah, I am sharing the prices and everything with you.
+Speaker B: Yeah.
+Speaker A: Okay. Yeah. Okay.
+Speaker B: Thank you.
+Speaker A: No problem. Is there anything else that you want me to help you out with?
+Speaker B: No. Oh good. Just email me, please.
+Speaker A: Sure. I am just emailing it and even sending you an SMS. Please check and. Okay, that's all from my end. So thank you for calling CBD. Bovis, you were speaking to Lara. Have a great day ahead.
+Speaker B: You too. Bye bye.
+Speaker A: Take care.
+Speaker B: Thank you.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Shijuka',
+    start: 9814,
+    end: 10850
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lara',
+    start: 13326,
+    end: 13646
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD Movers',
+    start: 13846,
+    end: 14662
+  },
+  {
+    entity_type: 'date',
+    text: '14 October',
+    start: 108276,
+    end: 110840
+  },
+  {
+    entity_type: 'date',
+    text: '14 October',
+    start: 113292,
+    end: 114308
+  },
+  {
+    entity_type: 'time',
+    text: '07:00 a.m',
+    start: 122228,
+    end: 122660
+  },
+  {
+    entity_type: 'time',
+    text: '09:00 a.m',
+    start: 122908,
+    end: 123612
+  },
+  {
+    entity_type: 'time',
+    text: '10:00 a.m',
+    start: 126868,
+    end: 127236
+  },
+  {
+    entity_type: 'time',
+    text: '02:00 p.m',
+    start: 127436,
+    end: 128084
+  },
+  {
+    entity_type: 'time',
+    text: '02:00 p.m',
+    start: 129828,
+    end: 130180
+  },
+  {
+    entity_type: 'time',
+    text: '06:00 p.m',
+    start: 130428,
+    end: 131240
+  },
+  { entity_type: 'time', text: 'Seven m', start: 138166, end: 138638 },
+  {
+    entity_type: 'time',
+    text: '09:00 a.m',
+    start: 138806,
+    end: 139150
+  },
+  {
+    entity_type: 'location',
+    text: 'haymarket',
+    start: 213598,
+    end: 214852
+  },
+  {
+    entity_type: 'location',
+    text: 'haymarket',
+    start: 221928,
+    end: 222704
+  },
+  {
+    entity_type: 'location',
+    text: 'second floor',
+    start: 243502,
+    end: 244558
+  },
+  {
+    entity_type: 'location',
+    text: 'Suzuka',
+    start: 298820,
+    end: 299572
+  },
+  {
+    entity_type: 'location',
+    text: 'Waverly',
+    start: 304196,
+    end: 304740
+  },
+  {
+    entity_type: 'location',
+    text: 'Haymarket',
+    start: 341630,
+    end: 342398
+  },
+  {
+    entity_type: 'location',
+    text: 'Waverley',
+    start: 342678,
+    end: 343610
+  },
+  {
+    entity_type: 'location',
+    text: 'Haymarket',
+    start: 346526,
+    end: 347478
+  },
+  {
+    entity_type: 'location',
+    text: 'hay market',
+    start: 398608,
+    end: 399312
+  },
+  {
+    entity_type: 'occupation',
+    text: 'professional movers',
+    start: 462520,
+    end: 463648
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$120',
+    start: 510510,
+    end: 511654
+  },
+  { entity_type: 'duration', text: 'hour', start: 512094, end: 512690 },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 519940,
+    end: 520892
+  },
+  {
+    entity_type: 'duration',
+    text: 'half hour',
+    start: 521660,
+    end: 522036
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$40',
+    start: 536700,
+    end: 537780
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$40',
+    start: 547648,
+    end: 548464
+  },
+  { entity_type: 'duration', text: 'hour', start: 569950, end: 570610 },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 572150,
+    end: 573006
+  },
+  {
+    entity_type: 'money_amount',
+    text: '60',
+    start: 573494,
+    end: 573806
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$180',
+    start: 574342,
+    end: 576078
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 580846,
+    end: 581590
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 583438,
+    end: 584478
+  },
+  {
+    entity_type: 'location',
+    text: 'hay market',
+    start: 594744,
+    end: 595664
+  },
+  {
+    entity_type: 'location',
+    text: 'haymarket',
+    start: 597056,
+    end: 597880
+  },
+  {
+    entity_type: 'email_address',
+    text: 'Shujuka dot s dot 1225 mail.com',
+    start: 630298,
+    end: 635510
+  },
+  {
+    entity_type: 'phone_number',
+    text: '410-5811',
+    start: 641130,
+    end: 644710
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 716760,
+    end: 717768
+  },
+  {
+    entity_type: 'duration',
+    text: 'half hour',
+    start: 717824,
+    end: 718660
+  },
+  {
+    entity_type: 'location',
+    text: 'waverly',
+    start: 734482,
+    end: 735410
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD',
+    start: 815036,
+    end: 815420
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Bovis',
+    start: 815460,
+    end: 815948
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lara',
+    start: 816836,
+    end: 817156
+  }
+]
+
+-ID of RECORDING:----------------
+
+144408_61433633015_14539_121101
+
+-Utterances:----------------
+
+Speaker A: This is Royce.
+Speaker B: Hello.
+Speaker A: Hi.
+Speaker B: Hi, Rose. This is Hazel from CBD Movers. How are you?
+Speaker A: Good, thanks to yourself.
+Speaker B: All right. All good. So received your email regarding the moving services. That's why I'm here to help you in that. Yeah.
+Speaker A: Oh, thank you.
+Speaker B: No worries. Just help me with a few details first. Okay. Then we can proceed further. All right.
+Speaker A: Okay.
+Speaker B: Yeah. So this is the best number to call you back in case the call gets disconnected?
+Speaker A: Yes, please. Thank you.
+Speaker B: Thank you. Can you please confirm your email address?
+Speaker A: Rose underscore tunis@yahoo.com.
+Speaker B: All right. And Rose, you're moving from eight Central Avenue, right. In Moore bank and going to eight Canville street in Boronia.
+Speaker A: That's correct.
+Speaker B: All right. And you're looking for the move on Fifth, right? 5 October, correct?
+Speaker A: Yes. I'm still sort of. I'm working out a date at the moment.
+Speaker B: No worries.
+Speaker A: No worries. A possible site.
+Speaker B: All right. And we are moving the complete house or just a few items?
+Speaker A: Look, not the complete house. I'm trying to sell as much I can. So it's not going to be the complete. It's not going to be a complete house.
+Speaker B: Okay. I mean, one bedroom, two bedroom, three, four.
+Speaker A: Look, I'm hiding two bed. I've got three bedrooms, but I'm hoping one bedroom and one office.
+Speaker B: All right. All right. Just help me with the big and the heavy items. Okay. Like the beds, I mean, white coats, tall boys, et cetera, things like that.
+Speaker A: So bedroom, it could be a bed? Bed, dresser, lounge. It would be a tv. The kitchen, it would be a fridge. Sorry. From living room, couch, could be. I'll try to get rid of. I'm trying to get rid of it beforehand, but if not the couch could be a possibility. Then I've got some kitchen. The main thing from kitchen is the fridge, laundry. So washing machine and a dryer.
+Speaker B: All right.
+Speaker A: Both front loaders and a desk.
+Speaker B: All right. Okay.
+Speaker A: And there could be just few items in boxes.
+Speaker B: All right. Any idea how many boxes there mean 510 boxes or more than that?
+Speaker A: Five boxes probably. Five boxes.
+Speaker B: All right. And the fridge you were talking about, is this a single door or the double door?
+Speaker A: One double door.
+Speaker B: All right. All right. Okay. So everything can be easily moved by the two movers. Right. There is no heavy, special, any awkward item like a piano, pool table, marble top table, anything like that?
+Speaker A: There is a treadmill.
+Speaker B: Okay. All right. That can be dismantled. Yeah. I'm too dismantled already.
+Speaker A: Yes.
+Speaker B: All right. All right. No worries then. That is fine. Then we can do that. No worries. And yes. Do you want the movers to help you in dismantling or assembling of the bin?
+Speaker A: Um, no, I should be able to see that.
+Speaker B: All right, thank you. And yes, the parking will be available, right. And pick up and drop off under 50 meters.
+Speaker A: That's correct.
+Speaker B: Lovely. Is it normal parking on the street, the driveway or anything else?
+Speaker A: Yeah, just normal street.
+Speaker B: Yes. All right. Just make sure. Yeah, just make sure two car parking space will be there. Okay. 7 meters long, 4 meters wide, height clearance 3.3 meters. And the truck will be having the capacity of 18 to 20 m³. Okay. Please make sure it will be available. And yes, one last thing now. So do we have any stairs or we are just moving from ground level to ground level?
+Speaker A: Ground to ground.
+Speaker B: All right. No stairs involved? No. All right. And who is going to make the payment, right? You. Correct. Or somebody else?
+Speaker A: No, I will make the payment.
+Speaker B: All right. Okay. Now let me just help you with the prices and the availability.
+Speaker A: Yeah, thank you.
+Speaker B: No worries. Just one moment. And as I can check from the pickup to the drop off, it's a 15 minutes drive only, right?
+Speaker A: Yes.
+Speaker B: All right. And the 5 October, that is a weekend. All right. All right. So yes, the service we will be providing you is of two men with a four and a half ton truck at the hourly rate of just $130. Okay. And the truck I'm talking about, it has the hydraulic tailgate lift at the back which will make the loading and unloading very safe, secure and easy. Also the price is including of GSt as well as insurance is also covered under this, except the fragile items. There is just one time call out fees and that is also for the half an hour only. Right. $65, that's all. So there is no depot to depot, no fuel levy, no surprise cost, hidden judge, nothing. Just add the job day after the one complete hour. You just need to add $65 with every half an hour. I mean as long as it takes. And yes, your time starts when the one was arrived.
+Speaker A: Hang on. What you're saying is 130 hours/hour plus $65 addition to every hour.
+Speaker B: How much? Sorry, how much did you say?
+Speaker A: Sorry, you said 130 /hour let's call out 65. 195. And then every hour you said there'll be addition of 65.
+Speaker B: Okay, so after the 1 hour, as only 1 hour is the minimum. Okay. After that half an hour increment is there, which means you will be paying only for the time that is being utilized. See, sometimes what happens, it takes only 20 or 25 minutes, right. So that you will be paying only for that half an hour and not for the one complete hour that is.
+Speaker A: It's not gonna take 40, 25 minutes. It's gonna take more than 25 minutes to even delude the perniciously.
+Speaker B: Fine. Completely fine. See, I'm just informing you that you don't have to pay for the one complete hour if the job will be done. I mean, within half an hour only, correct? That is what I'm saying. Yeah.
+Speaker A: It goes for more than an hour, so. Sorry, I misunderstood.
+Speaker B: Then half an hour increment is there. So you just need to add $65 with every half an hour as long as it takes. That's all. And yes, your time stops when the movers arrive at the pickup property.
+Speaker A: Excuse me? Sorry, I'm getting confused. $65 edition per half an hour.
+Speaker B: Mm hmm. Yeah. Correct.
+Speaker A: On top of $130 an hour.
+Speaker B: Okay, so first hour, 130 for an hour, plus the half an hour call out fees, that the $65. Okay. After that. I mean, after the 1 hour, half an hour increment is there. So you were just adding $65 with every half an hour. Now you got that?
+Speaker A: So $65 every half an hour as long as it takes, plus 135 every hour.
+Speaker B: No, no, no. Not at all. Not at all. I do have an hour increment. Why you have to pay for the. Right.
+Speaker A: That's what I'm. That's why I'm getting every hourly is 130 plus every minute, plus 65 every half an hour. So 65 30.
+Speaker B: Yeah.
+Speaker A: So it's gonna charge me. So an hour will cost me. So when the first. The hour will cost me, um, 131.
+Speaker B: 30 for an hour. $130. The hourly rate is 130 only. Okay.
+Speaker A: Okay.
+Speaker B: Yes.
+Speaker A: Let me summarize this for you.
+Speaker B: For the second hour. Right? I mean, once the 1 hour will be done, after that, 130 for every hour. Right. That is why I'm saying 65 plus 65, half an hour increment. Right.
+Speaker A: Okay.
+Speaker B: And then $130.
+Speaker A: Okay.
+Speaker B: You'll be. I think. Let me summarize this to you. See.
+Speaker A: Yeah. If you could send me an email, that'd be lovely. Because at the moment, it sounds like I'll be paying $260 per hour.
+Speaker B: No, just 130, not 260. It's 131 30.
+Speaker A: Okay.
+Speaker B: All right, let's summarize. So 130 for an hour plus half an hour increase, half an hour, call out fee, $65, which is a onetime charge. Okay. In total, $195. That's all. And when the job goes beyond 1 hour, you are adding $65 with every half an hour. That's all. No other extra hidden cost.
+Speaker A: Okay. All right.
+Speaker B: That's.
+Speaker A: That makes sense.
+Speaker B: Now, now, you got that?
+Speaker A: Yes, yes. Now, absolutely.
+Speaker B: Thank you and no worries. And now if you're happy with the prices and everything, shall I check the availability for you? I mean, around what time you're looking for the move in the early morning, mid morning, afternoon.
+Speaker A: I'm gonna be looking at in the morning, early morning.
+Speaker B: And also we are quite flexible with the date and time also. So I mean, as you were saying, that might your date will change. So no worries. You just need to ring us back and we will change the date for you. No worries about that. Okay.
+Speaker A: Okay, now that sounds good. Thank you very much. Really appreciate.
+Speaker B: No worries. Also, any updation will be there. We'll do that for you. You want to add some items, you want to remove some items? Okay. Completely fine. Okay, so let me just check the slots available. Give me one moment. And are you looking for the cleaning services as well, Rose?
+Speaker A: I am, yes. I'm renting out my house. Yes, I am.
+Speaker B: Okay, so no worries for tomorrow. I will arrange a call back for you and we'll be calling you back for that also. Okay?
+Speaker A: Oh, thank you very much. That would be, I really appreciate that.
+Speaker B: No worries. No worries. Okay, so yeah, we do have the early morning slot available. That is between 07:00 a.m. to 09:00 a.m. the movers can arrive anytime between the slot, but they will be calling you half an hour prior. They let you know in advance that they are coming to your property. All right.
+Speaker A: Okay. All right.
+Speaker B: Now that sounds 07:00 a.m. to 09:00 a.m. is fine with you? Yeah.
+Speaker A: Yes, that should be 07:00 a.m. would it be slightly bit later?
+Speaker B: Yeah, 10:00 a.m. to 02:00 p.m. is also available.
+Speaker A: Okay. Ten to two sounds better.
+Speaker B: All right, so again, same thing. The movers can arrive any time between the slot, but they'll be calling you half an hour. Okay. They let you know. And yes, now she'll book the ship for the 5 October right between 10:00 a.m. to 02:00 p.m. and I will be sending you everything in writing, the booking confirmation email as well as a text message. Everything will be in writing. Yeah.
+Speaker A: Okay. Right now if, because my partner is gonna be here soon and then I just confirmed with him the date and the time.
+Speaker B: Just reply back. No worries. Just reply back to the email or text message. We'll do that for you. Don't worry. I. Okay.
+Speaker A: Okay, that sounds good.
+Speaker B: Yes and yes. In the confirmation email. Right. Just one moment. Because the call out fee, $65 is taken as an advance and rest of the payment customer can make it, I mean, when the job will be done. So yes. How would you like to do that?
+Speaker A: Oh, as I said, I'll have to confirm.
+Speaker B: Okay, one thing. No worries. No worries. Do one thing when you'll be so do one thing when you'll be confirming it with your partner regarding the change of date or time or anything. Okay. And that time in the booking confirmation email. Okay. All the payment details will be mentioned. So whatever suits you the best, you can make it, okay?
+Speaker A: Oh, perfect. Thank you.
+Speaker B: No worries. Just make sure once the payment will be done from your end, take the screenshot and send it to us. Okay. Just reply back to the email. We can update that here. All right. Yes. So for now it's all booked and I'm all confirmed. Rose, for the 5 October between 10:00 a.m. to 02:00 p.m. okay, I'm sending you the confirmation email with a text message. All right.
+Speaker A: Okay.
+Speaker B: All right then is there anything else I can help you with now?
+Speaker A: That's it. Thank you. And if you can pass my details on to the cleaning services that beloved, we'll do that.
+Speaker B: We'll do that. Okay.
+Speaker A: Okay, thank you. Thank you very much.
+Speaker B: No worries. And if any query will be there, you can reach us back. Anytime. You can ask for me, this is Hazel. Okay, thank you, doc.
+Speaker A: Thanks, Hazel. Really appreciate it.
+Speaker B: All right. And thank you so much, Rose, for choosing CBD movers. You were talking to Hazel. Have a good day. Bye bye.
+Speaker A: You too.
+Speaker B: Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'person_name',
+    text: 'Royce',
+    start: 17336,
+    end: 18100
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Rose',
+    start: 21830,
+    end: 22086
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Hazel',
+    start: 22374,
+    end: 22750
+  },
+  {
+    entity_type: 'organization',
+    text: 'CBD Movers',
+    start: 23062,
+    end: 23990
+  },
+  {
+    entity_type: 'email_address',
+    text: 'Rose underscore tunis@yahoo.com',
+    start: 53730,
+    end: 56390
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Rose',
+    start: 58346,
+    end: 58698
+  },
+  {
+    entity_type: 'location',
+    text: 'eight Central Avenue',
+    start: 59586,
+    end: 60802
+  },
+  {
+    entity_type: 'location',
+    text: 'Moore bank',
+    start: 61450,
+    end: 62074
+  },
+  {
+    entity_type: 'location',
+    text: 'eight Canville street',
+    start: 63002,
+    end: 64314
+  },
+  {
+    entity_type: 'location',
+    text: 'Boronia',
+    start: 64514,
+    end: 65350
+  },
+  { entity_type: 'date', text: 'Fifth', start: 69306, end: 69618 },
+  { entity_type: 'date', text: '5 October', start: 69962, end: 70650 },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 208666,
+    end: 209026
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 233086,
+    end: 233502
+  },
+  {
+    entity_type: 'duration',
+    text: '15 minutes',
+    start: 316094,
+    end: 316710
+  },
+  {
+    entity_type: 'date',
+    text: '5 October',
+    start: 322494,
+    end: 323206
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$130',
+    start: 337906,
+    end: 338914
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 362518,
+    end: 363110
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 364190,
+    end: 365110
+  },
+  {
+    entity_type: 'occupation',
+    text: 'judge',
+    start: 370878,
+    end: 371254
+  },
+  { entity_type: 'duration', text: 'day', start: 373534, end: 373846 },
+  {
+    entity_type: 'duration',
+    text: 'one complete hour',
+    start: 374486,
+    end: 375806
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 377102,
+    end: 377982
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 378622,
+    end: 379086
+  },
+  {
+    entity_type: 'duration',
+    text: '130 hours',
+    start: 387322,
+    end: 389474
+  },
+  { entity_type: 'duration', text: 'hour', start: 388258, end: 389474 },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 390474,
+    end: 391870
+  },
+  { entity_type: 'duration', text: 'hour', start: 394090, end: 394710 },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 400538,
+    end: 400962
+  },
+  { entity_type: 'duration', text: 'hour', start: 400986, end: 402994 },
+  {
+    entity_type: 'money_amount',
+    text: '65',
+    start: 404770,
+    end: 405990
+  },
+  {
+    entity_type: 'money_amount',
+    text: '195',
+    start: 408010,
+    end: 409310
+  },
+  { entity_type: 'duration', text: 'hour', start: 411908, end: 412188 },
+  {
+    entity_type: 'money_amount',
+    text: '65',
+    start: 413708,
+    end: 414560
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 416988,
+    end: 417820
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 418580,
+    end: 418956
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 420964,
+    end: 421532
+  },
+  {
+    entity_type: 'duration',
+    text: '20 or 25 minutes',
+    start: 428180,
+    end: 429300
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 432140,
+    end: 432636
+  },
+  {
+    entity_type: 'duration',
+    text: 'one complete hour',
+    start: 433164,
+    end: 434364
+  },
+  {
+    entity_type: 'duration',
+    text: '40, 25 minutes',
+    start: 436788,
+    end: 437900
+  },
+  {
+    entity_type: 'duration',
+    text: '25 minutes',
+    start: 439708,
+    end: 440396
+  },
+  {
+    entity_type: 'duration',
+    text: 'one complete hour',
+    start: 449196,
+    end: 450444
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 452364,
+    end: 452860
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 457476,
+    end: 457892
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 459916,
+    end: 460460
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 462332,
+    end: 463236
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 463820,
+    end: 464402
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 469206,
+    end: 469566
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 476430,
+    end: 477830
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 479438,
+    end: 480450
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$130',
+    start: 484766,
+    end: 486038
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 486094,
+    end: 486850
+  },
+  { entity_type: 'duration', text: 'hour', start: 489406, end: 489726 },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 489798,
+    end: 490342
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 490638,
+    end: 490990
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 491438,
+    end: 491998
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 493246,
+    end: 494014
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 496318,
+    end: 496786
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 496858,
+    end: 497322
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 499370,
+    end: 500322
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 500922,
+    end: 501674
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 504714,
+    end: 506430
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 507786,
+    end: 508710
+  },
+  {
+    entity_type: 'money_amount',
+    text: '135',
+    start: 511730,
+    end: 512778
+  },
+  { entity_type: 'duration', text: 'hour', start: 513154, end: 513750 },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 518786,
+    end: 519042
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 530371,
+    end: 531675
+  },
+  {
+    entity_type: 'duration',
+    text: 'minute',
+    start: 536219,
+    end: 537039
+  },
+  {
+    entity_type: 'money_amount',
+    text: '65',
+    start: 539555,
+    end: 540219
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 540643,
+    end: 541539
+  },
+  {
+    entity_type: 'money_amount',
+    text: '65 30',
+    start: 542059,
+    end: 544199
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 548339,
+    end: 548867
+  },
+  { entity_type: 'duration', text: 'hour', start: 552130, end: 552378 },
+  {
+    entity_type: 'money_amount',
+    text: '131',
+    start: 555090,
+    end: 555474
+  },
+  {
+    entity_type: 'money_amount',
+    text: '30',
+    start: 555522,
+    end: 557430
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 560738,
+    end: 561362
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$130',
+    start: 561466,
+    end: 562750
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 565418,
+    end: 565874
+  },
+  { entity_type: 'duration', text: 'hour', start: 576074, end: 576434 },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 577866,
+    end: 578226
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 579522,
+    end: 580210
+  },
+  { entity_type: 'duration', text: 'hour', start: 580762, end: 581258 },
+  {
+    entity_type: 'money_amount',
+    text: '65',
+    start: 582930,
+    end: 583386
+  },
+  {
+    entity_type: 'money_amount',
+    text: '65',
+    start: 583658,
+    end: 584178
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 584234,
+    end: 584706
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$130',
+    start: 589170,
+    end: 590350
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$260',
+    start: 606682,
+    end: 608250
+  },
+  { entity_type: 'duration', text: 'hour', start: 608706, end: 609310 },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 610536,
+    end: 611384
+  },
+  {
+    entity_type: 'money_amount',
+    text: '260',
+    start: 611952,
+    end: 612584
+  },
+  {
+    entity_type: 'money_amount',
+    text: '131 30',
+    start: 613000,
+    end: 615024
+  },
+  {
+    entity_type: 'money_amount',
+    text: '130',
+    start: 618280,
+    end: 618824
+  },
+  {
+    entity_type: 'duration',
+    text: 'an hour',
+    start: 619056,
+    end: 619488
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 619832,
+    end: 620272
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 620872,
+    end: 621392
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 622080,
+    end: 622880
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$195',
+    start: 625136,
+    end: 626192
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 628512,
+    end: 628968
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$65',
+    start: 629640,
+    end: 630440
+  },
+  ... 29 more items
+]
+
+-ID of RECORDING:----------------
+
+141206_61452644511_14539_121083
+
+-Utterances:----------------
+
+Speaker A: Thank you for calling CVD movers. My name is Dawson. How many help you?
+Speaker B: Hi, man, how are you?
+Speaker A: I'm doing great, how about you?
+Speaker B: Yeah, good, thank you. Yeah, yeah. We would like to get price on moving. Moving stuff.
+Speaker A: Sure, definitely. I'm gonna help you with that. May I have your name for the reference please?
+Speaker B: Yeah. Amandeep.
+Speaker A: Amandeep. That's perfectly fine. Yeah, amandeep. Just 1 second please.
+Speaker B: Okay.
+Speaker A: Just 1 second, Amandi. I'm just going to help you with that, okay? All right. 1 second please. I'm just checking for you and Aman, what, what date? You're looking for a move, just make sure.
+Speaker B: 29 September.
+Speaker A: Oh, this, this coming 29. Oh, great. The Sunday, right? I mean the 29th, 28th. The Saturday, right? That's perfectly fine. Yep, that's perfectly fine. And I'm an. Is it a right number to bring you back in case call get disconnected? The same number you're calling from? Yeah, that's perfectly fine. And how are you doing today, Aman?
+Speaker B: Yeah, good, thank you.
+Speaker A: That's perfectly fine. And Amanu, like it's from where to where you're looking for a move.
+Speaker B: We are going from Balga to Villard.
+Speaker A: Balga to Bella, right? That's perfectly fine. Just 1 second to Ballard. 1 second, 1 second. Sorry. Uh, do you have a postcode of the ballot? Sorry, I'm just taking. Quickly. I got the balga. It's 6061. There's a postcode of that. Amen.
+Speaker B: Yeah, you can type blood. Address? 25 korosina. 25.
+Speaker A: Sorry. Yep. Oh, I got it. Coraccio vista, right? Correct.
+Speaker B: Yeah.
+Speaker A: Oh, that's perfectly fine. It's roughly about like a 63 kilometer around 1 hour driving, we can say roughly right from pickup to drop.
+Speaker B: Yeah.
+Speaker A: Oh great. That's perfectly fine. Thank you very much for the nomination. And Aman, how much stuff you're looking to be a move? It's like a one bedroom stuff. Bedroom stuff or more than that.
+Speaker B: Two bedroom. Two bedroom. But I have a three bed but I have no sofa.
+Speaker A: Oh, that's perfectly fine. Let's say considered like, you know, then the place of sofa, we can just put the one bed. Okay, that's fine. Yep. Okay. We can say two bedroom stuff, right? Completely. That's perfectly fine. And Aman, just wondering, can you give me the roughly idea of the list of item and then we can go. Go from there and I can give you the best size of truck and make sure everything can fit in one.
+Speaker B: Yeah. Three bed, one tv, one fridge.
+Speaker A: Okay.
+Speaker B: Yeah. And one dining table here. Yeah.
+Speaker A: Okay.
+Speaker B: Tv unit and tv.
+Speaker A: That's perfectly fine. And what's the size? What size of tv you have?
+Speaker B: Around 55 inch.
+Speaker A: That's perfectly fine. No issue with that.
+Speaker B: 65.
+Speaker A: Okay, sorry.
+Speaker B: 65, that's fine.
+Speaker A: Understand. No issue with that. Okay. And I'm gonna know, do you have any other, like a heavy stuff, any pool table, piano, marble top table, things like that or nothing super heavy like that?
+Speaker B: Yeah, we have one coffee table.
+Speaker A: Oh, that's fine. It's like a wooden one or like a marble one.
+Speaker B: And other boxes, like. No, it's not a marble one. Yeah.
+Speaker A: Okay, that's fine. And how many, like boxes? They can say like around 10, 15, 20. Like that roughly. Just make sure.
+Speaker B: Yeah. Max to Max. Ten.
+Speaker A: Oh, that's fine. That's perfectly fine. I thought like it's more than 2030. Like that. Okay, that's perfectly fine. I mean, can you just confirm me like the, how many, like the beds, the three beds that you're having, there are all double queen or single bedev, just make sure.
+Speaker B: Yeah, queen beds. Yeah.
+Speaker A: So they are all like queen beds?
+Speaker B: Yeah, yeah. Queen beds are. But only two have mattress. One is without mattress.
+Speaker A: Okay, that's perfectly fine. All right, so, okay, that's perfectly fine. 1 second, please. Okay, and now just let me tell you. 1 second. 1 second. Do you have any other, like, I mean, do we need to be a move anything from upstairs to downstairs, downstairs to upstairs, aman or. No, it's all flat.
+Speaker B: Yeah, flat.
+Speaker A: Oh, great. That's very easy. That's perfectly fine. Thank you very much for that. And I'm in. And I believe the parking is also available at the both property rate that need only seven meter long, four meter wide, around 3.3 meters.
+Speaker B: Yeah, that's not a problem.
+Speaker A: Perfectly fine. So let me give you the prices to you now. Okay. And then we can go from there. And I'm really sure I can give the very good price and really happy with the service and with the price. And also, do you have any preference on the day? Like if you're looking for anything in early morning, late morning like that, or any time it's fine for you, just make sure.
+Speaker B: Yeah.
+Speaker A: 08:00 08:00 okay. Let me give the process. That's fine. Let me give the progress to you, Aman. So what I'm gonna do for you, amen. I'm gonna send you two professional mover to you, right. And with the four and half ton truck and the truck that I'm talking about, Amin, have a hydraulic tailgate lift at the back which will make loading, unloading safe, secure and quick. Okay. And over all the prices that I'm gonna share with you, Aman, they all including off GSP and with two insurances, okay. So you don't have to pay anything extra for the GST. Anything extra for the insurances. They already including in the same price. And talk about the movers. They all are experienced mover, all are professional mover. And they have all the standard tools, trolley and dolly with them. And also they have safety blanket, okay. So they can wrap and pack all of your items. And Aman, I am going to offer you this man and truck service. Usually we charge 100 3140 with GST. But what I'm going to do for you, I'll make it the best price. Only 120 /hour for you. And with half an hour call out fee, no fuel charges, no insurance charges, nothing surprised, nothing hidden on the day of the trial. Okay. Only 120 is a per hour rate. Half an hour is a call out fee. But two movers truck including GST insurance, everything including that. And our time will start. They can, they deliver everything at the second property in Belga, right?
+Speaker B: Hello?
+Speaker A: So they can show you the clock.
+Speaker B: Hello?
+Speaker A: Can you hear me?
+Speaker B: Yeah, yeah. Sorry, your voice was cut off. Yes. So when your time will start?
+Speaker A: Our time will start when they reach at the first property at Balga. Right. Time will start when they reach the Balga property and time will stop. Once they deliver everything at the second property at Villad property. Then time will stop. Okay. And they can show you the clock.
+Speaker B: That's good.
+Speaker A: And Aman? Yes. And we don't have a two hour, three hour minimum. We have only one and a half an hour minimum. And after the one and half an hour, if we need any more time, then only $60 for every half an hour. That's including of everything, GST insurance, two man truck, everything in that. Okay. So just wondering if you're happy with that. Amen. So on the 20 on the 28 September, we got two slots available. When we got 07:00 a.m. to 09:00 a.m. one. We got ten to two. Even you wanna move at 07:00? 08:00 09:00 we'll put your preference. So what do you prefer? What do you want? Oh, you want 10:00 so I can do one thing for you. I can give you ten slot. That's fine. All right, so I can. I just booked it for you between 07:00 a.m. to 09:00 a.m. and the 07:00 a.m. is a time preference and they can give you half an hour notice, right. That we are coming.
+Speaker B: So how quickly, how many hours usually it takes.
+Speaker A: So generally when the customer have a two bedroom stuff. I'm just giving the. Generally because you have a less item, you don't have a lounges things very less time, right? Yeah. So generally the two bedrooms take like three to 4 hours roughly. That's roughly idea. Sometimes 3 hours. Sometimes like even less. Sometimes two hour. Two and a half an hour. Because depend on the item. Because you have a very less item. My job take very less time as well. Right. That's it. It depends, right. How much radio on the day of the job. So yeah. So before booking this floor, can you just confirm me the few things quickly? What is the like what is your email address? Amand make sure I can send you everything in writing. Whatever we discuss over the course.
+Speaker B: Yeah.
+Speaker A: What's your email address?
+Speaker B: Star one? Yeah.
+Speaker A: Star one s. Star one. Sorry. Star one?
+Speaker B: Yeah. Star1859. Yep@gmail.com.
+Speaker A: Perfectly fine. And can you just confirm like what is your last name? Aman Kaur. K a U R. You are perfectly fine. And can you give me the street name and number for the first property in Balga? What is the street name and number for the Balga property address?
+Speaker B: Yeah. 86 a.
+Speaker A: 86 a.
+Speaker B: Cluton c ull o. Yep. D o N. Yep. Crescent c r e S c e.
+Speaker A: N t. Yeah, that's fine. I got it. That's fine. Don't worry about that. All right. Damon. Sorry. So it's all done. All booked and confirmed. Right. And I just share the conversation, email and text message to you with booking reference number. Okay, so give me 1 minute.
+Speaker B: Okay.
+Speaker A: So I booked the job. I think. Sorry, I'm sorry. I think that's what. That's what someone, right? That's what Amandeep call, right? I guess. And what is your name? Sorry, I forgot. I'm sorry. I thought like your name is Amandeep. So just asking. That's your name or that's for someone just asking.
+Speaker B: No, no, that's my wife. Yeah.
+Speaker A: Okay. Okay. She's available. Okay, that's fine. So I mentioned her name. Okay. And they can give you half an hour notice. Okay. Before reaching the property. So I booked the job for you on the.
+Speaker B: Hello?
+Speaker A: Yeah, I'm listening. Yeah, I'm here. Yep. Yeah, hello?
+Speaker B: Yeah, sorry to bother you. Can we make it at 10:00 oh sure.
+Speaker A: I can make it 10:00 for you. That's fine. I can make it that I can book the ten to two slot. Right. And I can mention ten image time preference. Right. And they will be either ten or after ten. And they can give you half an hour notice. Okay, so all good. All done. Okay, so I booked the job for you for 28. Okay. Between ten to two. And they can give you half an hour notice. Okay.
+Speaker B: All right, thanks, man.
+Speaker A: And, and make sure the parking is available for the truck. We need at least seven meter long. Yeah, four meter wide, around 3.3 meters high, terrance. And should be like within 50 meters. All good. All done. And so who will be available on and who will be available on the day of the job to make a payment and all? Like, it will be you or it will be someone that you. On the day. Yeah, your partner, the amandeep is available. She will be available. The property?
+Speaker B: Yeah, yeah. On the spot here.
+Speaker A: Okay, that's perfectly fine. And, and what with the payment mode, on the day of the job will be a cash or card. Just make sure we know that.
+Speaker B: Yeah, we can, uh, uh, yeah, we can do like a bank transfer of card.
+Speaker A: Yeah, you can do. So you can make the payment like to the, like through the card because they have a first machine with them. Okay. You can pay through the car. Okay. Okay. To the movers directly.
+Speaker B: Yeah.
+Speaker A: All right. All right. All good. All done. And just last thing, aman. In order to secure the booking, which are the customer only, $60 a deposit and rest will be on the day by a cash or card. So is it possible you can put a six dollar deposit today and it's on the day? That should be okay for you. Just make sure. Hello? Aman, can you hear me?
+Speaker B: Hello?
+Speaker A: Yeah, I'm just saying like, that's fine if you're gonna make a full payment on that.
+Speaker B: Yeah, we will not cancel or anything.
+Speaker A: Yeah, that's great. This is what I want to hear from you. That's perfectly fine. Yeah, please don't cancel. Right. And if you're gonna pay to the movers, I'm okay because we are in the movie. Sure.
+Speaker B: I can understand.
+Speaker A: Yeah, that's perfectly fine. All right, Amand, thank you. Thank you for choosing CBD mover. Have a great day. Bye for now. Thank you.
+Speaker B: Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'organization',
+    text: 'CVD movers',
+    start: 1982,
+    end: 3230
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Dawson',
+    start: 3982,
+    end: 4518
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amandeep',
+    start: 28278,
+    end: 29210
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amandeep',
+    start: 29790,
+    end: 30646
+  },
+  {
+    entity_type: 'person_name',
+    text: 'amandeep',
+    start: 32430,
+    end: 33046
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amandi',
+    start: 40550,
+    end: 40902
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Aman',
+    start: 53694,
+    end: 54182
+  },
+  {
+    entity_type: 'date',
+    text: '29 September',
+    start: 58542,
+    end: 60118
+  },
+  { entity_type: 'date', text: '29', start: 61582, end: 62370 },
+  { entity_type: 'date', text: '29th', start: 66270, end: 67130 },
+  { entity_type: 'date', text: '28th', start: 68430, end: 68998 },
+  { entity_type: 'person_name', text: 'an', start: 74374, end: 74478 },
+  {
+    entity_type: 'person_name',
+    text: 'Aman',
+    start: 84148,
+    end: 84800
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amanu',
+    start: 89756,
+    end: 90692
+  },
+  { entity_type: 'location', text: 'Balga', start: 95500, end: 96148 },
+  {
+    entity_type: 'location',
+    text: 'Villard',
+    start: 96476,
+    end: 97240
+  },
+  { entity_type: 'location', text: 'Balga', start: 97940, end: 98532 },
+  { entity_type: 'location', text: 'Bella', start: 98716, end: 99020 },
+  {
+    entity_type: 'location',
+    text: 'Ballard',
+    start: 107704,
+    end: 108128
+  },
+  {
+    entity_type: 'location',
+    text: 'balga',
+    start: 119032,
+    end: 119368
+  },
+  { entity_type: 'location', text: '6061', start: 119632, end: 120780 },
+  {
+    entity_type: 'location',
+    text: '25 korosina',
+    start: 126760,
+    end: 128260
+  },
+  { entity_type: 'location', text: '25', start: 129240, end: 130540 },
+  {
+    entity_type: 'location',
+    text: 'Coraccio vista',
+    start: 138530,
+    end: 139482
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 146882,
+    end: 147266
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Aman',
+    start: 155258,
+    end: 155786
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Aman',
+    start: 179376,
+    end: 180180
+  },
+  { entity_type: 'time', text: '08:00', start: 346798, end: 347530 },
+  { entity_type: 'time', text: '08:00', start: 348350, end: 349250 },
+  {
+    entity_type: 'person_name',
+    text: 'Aman',
+    start: 353614,
+    end: 354126
+  },
+  {
+    entity_type: 'person_name',
+    text: 'amen',
+    start: 355974,
+    end: 356534
+  },
+  {
+    entity_type: 'occupation',
+    text: 'professional mover',
+    start: 358750,
+    end: 360142
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amin',
+    start: 367830,
+    end: 368374
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Aman',
+    start: 381876,
+    end: 382348
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 398398,
+    end: 398854
+  },
+  {
+    entity_type: 'occupation',
+    text: 'mover',
+    start: 400070,
+    end: 400606
+  },
+  {
+    entity_type: 'occupation',
+    text: 'professional mover',
+    start: 401198,
+    end: 402398
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Aman',
+    start: 412902,
+    end: 413650
+  },
+  {
+    entity_type: 'money_amount',
+    text: '100 3140',
+    start: 418222,
+    end: 419694
+  },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 425660,
+    end: 426096
+  },
+  { entity_type: 'duration', text: 'hour', start: 426118, end: 427660 },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 428996,
+    end: 429540
+  },
+  {
+    entity_type: 'money_amount',
+    text: '120',
+    start: 440956,
+    end: 441396
+  },
+  { entity_type: 'duration', text: 'hour', start: 441828, end: 442020 },
+  {
+    entity_type: 'duration',
+    text: 'Half an hour',
+    start: 442620,
+    end: 443132
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 444548,
+    end: 444964
+  },
+  {
+    entity_type: 'location',
+    text: 'Belga',
+    start: 457684,
+    end: 458012
+  },
+  {
+    entity_type: 'location',
+    text: 'Balga',
+    start: 468796,
+    end: 469428
+  },
+  {
+    entity_type: 'location',
+    text: 'Balga',
+    start: 472364,
+    end: 472668
+  },
+  {
+    entity_type: 'location',
+    text: 'Villad',
+    start: 478998,
+    end: 479326
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Aman',
+    start: 484446,
+    end: 484958
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 486166,
+    end: 486502
+  },
+  {
+    entity_type: 'duration',
+    text: 'three hour',
+    start: 486526,
+    end: 486910
+  },
+  {
+    entity_type: 'duration',
+    text: 'one and a half an hour',
+    start: 488246,
+    end: 489094
+  },
+  {
+    entity_type: 'duration',
+    text: 'one and half an hour',
+    start: 490366,
+    end: 491342
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 493598,
+    end: 494246
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 494630,
+    end: 495278
+  },
+  { entity_type: 'date', text: '20', start: 506256, end: 506776 },
+  {
+    entity_type: 'date',
+    text: '28 September',
+    start: 507296,
+    end: 508512
+  },
+  {
+    entity_type: 'time',
+    text: '07:00 a.m',
+    start: 510880,
+    end: 511256
+  },
+  {
+    entity_type: 'time',
+    text: '09:00 a.m',
+    start: 511456,
+    end: 511920
+  },
+  { entity_type: 'time', text: 'ten', start: 512528, end: 512672 },
+  { entity_type: 'time', text: 'two', start: 512856, end: 513184 },
+  { entity_type: 'time', text: '07:00', start: 514664, end: 515208 },
+  { entity_type: 'time', text: '08:00', start: 515264, end: 515696 },
+  { entity_type: 'time', text: '09:00', start: 515728, end: 516304 },
+  { entity_type: 'time', text: '10:00', start: 522344, end: 522944 },
+  {
+    entity_type: 'time',
+    text: '07:00 a.m',
+    start: 533614,
+    end: 533982
+  },
+  {
+    entity_type: 'time',
+    text: '09:00 a.m',
+    start: 534134,
+    end: 534534
+  },
+  {
+    entity_type: 'time',
+    text: '07:00 a.m',
+    start: 534886,
+    end: 535198
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 537046,
+    end: 537422
+  },
+  {
+    entity_type: 'duration',
+    text: 'hours',
+    start: 541174,
+    end: 541486
+  },
+  {
+    entity_type: 'duration',
+    text: 'three to 4 hours',
+    start: 553526,
+    end: 554246
+  },
+  {
+    entity_type: 'duration',
+    text: '3 hours',
+    start: 556056,
+    end: 556776
+  },
+  {
+    entity_type: 'duration',
+    text: 'two hour',
+    start: 559056,
+    end: 559416
+  },
+  {
+    entity_type: 'duration',
+    text: 'Two and a half an hour',
+    start: 559448,
+    end: 560240
+  },
+  {
+    entity_type: 'email_address',
+    text: 'Star one',
+    start: 580568,
+    end: 581652
+  },
+  {
+    entity_type: 'email_address',
+    text: 'Star one s',
+    start: 582772,
+    end: 583732
+  },
+  {
+    entity_type: 'email_address',
+    text: 'Star one',
+    start: 583796,
+    end: 584640
+  },
+  {
+    entity_type: 'email_address',
+    text: 'Star one',
+    start: 587708,
+    end: 588680
+  },
+  {
+    entity_type: 'email_address',
+    text: 'Star1859',
+    start: 590212,
+    end: 593400
+  },
+  {
+    entity_type: 'email_address',
+    text: 'gmail.com',
+    start: 594460,
+    end: 598080
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Aman Kaur',
+    start: 602756,
+    end: 605516
+  },
+  {
+    entity_type: 'person_name',
+    text: 'K a U R',
+    start: 605588,
+    end: 606800
+  },
+  {
+    entity_type: 'location',
+    text: 'Balga',
+    start: 612202,
+    end: 612802
+  },
+  {
+    entity_type: 'location',
+    text: 'Balga',
+    start: 614074,
+    end: 614362
+  },
+  { entity_type: 'location', text: '86 a', start: 616730, end: 617910 },
+  { entity_type: 'location', text: '86 a', start: 618770, end: 620110 },
+  {
+    entity_type: 'location',
+    text: 'Cluton',
+    start: 622250,
+    end: 622954
+  },
+  {
+    entity_type: 'location',
+    text: 'c ull o',
+    start: 623002,
+    end: 624510
+  },
+  {
+    entity_type: 'location',
+    text: 'D o N',
+    start: 628210,
+    end: 629310
+  },
+  {
+    entity_type: 'location',
+    text: 'Crescent',
+    start: 632540,
+    end: 633132
+  },
+  {
+    entity_type: 'location',
+    text: 'c r e S c e. N t',
+    start: 633196,
+    end: 635076
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Damon',
+    start: 638444,
+    end: 639020
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amandeep',
+    start: 655356,
+    end: 655772
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amandeep',
+    start: 660524,
+    end: 661020
+  },
+  {
+    entity_type: 'marital_status',
+    text: 'wife',
+    start: 665686,
+    end: 666062
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 674734,
+    end: 675126
+  },
+  { entity_type: 'time', text: '10:00', start: 719346, end: 720230 },
+  { entity_type: 'time', text: '10:00', start: 722362, end: 722762 },
+  ... 19 more items
+]
+
+-ID of RECORDING:----------------
+
+142635_61401753911_14539_121019
+
+-Utterances:----------------
+
+Speaker A: Calling CBD movers. My name is Mari. How may I assist you today?
+Speaker B: Hello, good evening. My name is Amaka. I wanted to inquire about your services. I wanted to ask how much you guys take per hour.
+Speaker A: Okay, no worries. We'll definitely help you with your move. And with that, we need just few of the details. Can I ask, like, on which date you planning for the move?
+Speaker B: I'm thinking of the 24th of this month.
+Speaker A: 24Th of this month. Okay, so it's Tuesday for 24. 24 September.
+Speaker B: Yeah. Yes. Yes.
+Speaker A: Okay. And can I ask, like it is helping with the postcode for the pickup and the drop off to. Uh huh.
+Speaker B: So pickup is 2617. Just give me a second so I get drop off. So drop off is.
+Speaker A: 2615-2615 and can you help me with the sub of name as well?
+Speaker B: So pick up Lawson, drop off. Stradnum. Stradnan.
+Speaker A: Okay. And just give me a second. And how can you send it to me? Sorry, can you just spell it for me? Yeah, I got it. I think. Yeah, it's right now. Yep. Okay, just give me a second. So. All right, and how many bedrooms? We are moving? Like, it's a one bedroom, two bedroom.
+Speaker B: Four bedrooms, four bedroom stuff.
+Speaker A: Okay, and can you just help me with the list of item. Roughly what are the items you're moving here?
+Speaker B: So we're going to move beds, fridge, a small freezer, tvs, chair, a tv, one tv and one couch. Yeah. And a dining table.
+Speaker A: How many kids?
+Speaker B: Yeah. That's a washing machine and dryer.
+Speaker A: Yes. And here, like, we have normal household stuff for four bedroom, we can say yes.
+Speaker B: No, just normal household stuff.
+Speaker A: Yes. And do we have any hobby or queer item, like piano, pool table, marvel, top table, something like that?
+Speaker B: No, we're gonna pick those ones up by ourselves. But we have a small table. It's a very small, very small wooden coffee table. A small coffee table. And a tv stand. A wooden. A small tv stand.
+Speaker A: Okay. All right. And now. Okay, and is it a ground to ground move or we have to move from upstairs to downstairs?
+Speaker B: Sorry?
+Speaker A: It's a ground to ground level move or we have to move from upstairs to downstairs.
+Speaker B: Can you please repeat what you said?
+Speaker A: Like, just confirming here? Like, it's a ground to ground level move. We have to move from ground to ground level, or is there something to move from stairs? Sorry.
+Speaker B: So you just need to move the mattress from the bed. They cannot move it now. They have to remove everything. Now you have to lose it. Do you know that? You know you have to lose the bed just for them to carry them. I wanted to ask, do we have to lose our beds or can you just pick it up like that?
+Speaker A: Yeah, if you like. If you want, we can, you know, dismantle and assemble the beds for you. Right. Movers have standard toolkit like Allen keys, screwdrivers. So there is nothing to worry about. Whatever can be dismantled, assemble, they will dismantle it for you. Assemble it for you. Right. So there is nothing to worry about.
+Speaker B: Okay. So how much is it going to be?
+Speaker A: Okay, so let me quickly help you with the prices. First, for your move, we will send you two professional movers with a four and a half truck. And the truck I'm talking about has a hydraulic tailgate lift at the back which will make loading, unloading safe, secure, quick, and I can offer you this man and trust services and. Just, just give me a second. Sorry. We have four bedrooms. So we are giving you here a 810 truck, two men and a eight ton truck. Right. And your id price will be $150. Only 150 will be your hourly price. All inclusive, GST insurances. And on the top of that, there will be one of fee, one time charge for call out. It's $75 only. And that's it. No extra costs, no hidden charges on the day of job. And only 1 hour is minimum. Right. If the job takes 1 hour to complete the job, you only need to pay for 1 hour. And if it goes beyond, then we'll charge you by half an hour increment. Right. And yes, it's a completely door to door service. So the clock starts once the mover arrived at the pickup property, start loading the item and it stops once they unload the last item at the drop of property. So there will be no depot to depot charge, no fuel charge, no hidden surprise cost on the day of, everything is in all inclusive in the same prices. $150, that is for two men and 810 truck, 150 will be your only price. And only $75 is one of free on the top of that. And that's strict.
+Speaker B: So $75 is for what?
+Speaker A: $75 is for the call out, the return fee. As we are not charging you here any depot to depot charge or any, you know, fuel charge here, we are only charging you one time charge for the column that is half of your hourly price. One time charge, only $75. Right. Let me give you the ballpark figure. Right? So like I just check here, from your pickup and the drop off there is 25 to 30 minutes. 25 to 30 minutes drive, right? You can say, and is it from.
+Speaker B: Pickup to drop off?
+Speaker A: Yeah, from pickup to drop off.
+Speaker B: No, pick up to drop off is about 13 minutes. It's not far from the house.
+Speaker A: Okay, just give me a second.
+Speaker B: Give me. Just give me a second. Let me see.
+Speaker A: Yeah, really sorry for that. Yeah, it's 15 minutes drive.
+Speaker B: About 1315? Yeah, 13 to 15 minutes.
+Speaker A: Yeah, 15 minutes drive. I got it. Sorry. My bad. So, yeah, so we like. It's a 15 minutes drive time and we can say like 1 hour to load the item. 1 hour to unload the item. Let's take like 3 hours.
+Speaker B: Can I ask you if we were doing 4 hours? If we needed to do 4 hours, how much is that for 4 hours.
+Speaker A: Okay, so if the job takes four hour, it will be four into 150 and it will be 600 plus 75. So in total for 4 hours, it will be 675.
+Speaker B: So what did you call the. What's that $75 for? You said it's a call out fee. What does that mean?
+Speaker A: This amount is for, you know, for returning back our movers from your drop up to base it. As we, as you know, lot of company charge from depot to depot. We are not charging you from depot to depot calls. They charge two times for the callout. Right. Once they arrive from their base to your pickup and from your. From your drop off, they go back to their base. So we only charging you from returning back for your. From your drop off to our base. Right. Only one time chart.
+Speaker B: Okay. No problems.
+Speaker A: Yes.
+Speaker B: Is it okay if I call you back tomorrow? Are you going to be the one on the call?
+Speaker A: Okay, yeah, no worries. You can.
+Speaker B: What's your name, please?
+Speaker A: My name is Maddie.
+Speaker B: Okay. I'll just call back tomorrow and then maybe we can. Then we can pick up from there. But, yeah, I'll just talk to my family about it.
+Speaker A: Okay, no worries. So look what I can do best for you. I'm just sending you everything in writing right over the email, over the text, so that you can just discuss with your family. So can you just please help me with your email address?
+Speaker B: Okay, I'll just spell it for you. Is that fine? So a for apple. M for mango. A for apple, k for key. A for apple, n for nose. W for water. A for apple.
+Speaker A: Yes.
+Speaker B: F for food.
+Speaker A: Yes.
+Speaker B: O for orange. R for rat. Nine, eight. So nine and 8@gmail.com. so that's amaka 1498@gmail.com.
+Speaker A: Okay, and your name is.
+Speaker B: Okay. Is it okay if you repeat it?
+Speaker A: Yeah. Yeah. It's a for alpha, m for Mike, a for alpha, k for king, a for alpha, n for November. W for whiskey, a for alpha, f for five, o for Oscar, r for Romeo, number 90 8@gmail.com. correct.
+Speaker B: That's it. That's it. Yeah.
+Speaker A: Okay. And Amaka, I have an alternate option for you as well. So if you are, if you will like. So I can just help you with that as well. So look, I just check, as you told me, like we have, you know, we are not moving too far. It's only 15 minutes drive. So I have an alternate option for you. That is for like if you want, we can just go ahead with a, you know, medium size track. That is 4.510 job. Because, you know, I just checked like your, this list of item. We don't have mass jobs for like, because I had you. Because I had. I had offered you, you know, 810 job. That is a bigger one because.
+Speaker B: Yeah, we'll take the bigger one. We don't mind the big one. I think it's better we have a bigger one than a smaller one.
+Speaker A: Yeah. So, you know. Yes, so that's what I'm just offering you, like here the project for 4.5 tin track as well. For 4.5 tin truck it will be $120 and there will be half an hour call out. That is $60 half of the early price. Right? So that is for 4.5 tin truck. And yes, we can, like if the job, if, you know, if something left behind in one trip, we will cover it in the second trip as well, right? And there will be no extra charge for that as well. So if you wanna.
+Speaker B: Sorry, I did. Sorry, I didn't hear the last thing you said about covering the other charge. What did you say?
+Speaker A: Yeah, so, like, I'm just here informing you, like if you want, we can go hard with the medium sized truck as well, right? That is an alternate option because we don't have much stuff. Right? So if the job. Not, like if. If we cover the job in one go and if something left behind, so we will cover in the second trip as well. And there will be no extra charge for that as well, right? Like we can go with multiple trucks.
+Speaker B: No, no, wait. Is it okay if I see a picture of the big truck and the small truck? Is that possible? Can you send it in the email?
+Speaker A: Really sorry for that. Like I. I will not able to send you the picture, but yes, I can give you the dimensions if you want. Like for the trucks. For a medium size and a bigger one.
+Speaker B: What's the, what's the dimension? For the medium one?
+Speaker A: Yes, for the medium one. Just give me a second.
+Speaker B: Yes.
+Speaker A: So it's 4.5 meters long and 1.9 meters high and 2.1 meter wide. It's for medium one. 4.519 meters high, 1.9 meters high and 2.1 meter wide.
+Speaker B: Okay.
+Speaker A: Yes. This is for medium size and for a bigger one, that is for eight ton. Let me help you with the dimensions for that as well.
+Speaker B: So is it okay if I. Just give me a second. Just so I see if I can have a look at that. Okay. And the other one is. What is it?
+Speaker A: Yes. So it's 6.5 meters long, 2.4 meters high.
+Speaker B: In 2.5 meters wide, 2.4 meters.
+Speaker A: High, 2.5 meters wide.
+Speaker B: Wide. Oh, yes. Wait, wait. 6.5 meters long, 2.5 meters watts wide.
+Speaker A: And 2.4 meters height.
+Speaker B: Okay.
+Speaker A: Yes. This is the cabin dimensions, like whatever the, you know, the cabin of the truck will be. Yes.
+Speaker B: Obviously. The bigger ones. The bigger. The bigger truck takes more stuff, right?
+Speaker A: Yeah, you know, the truck. Okay, perfect. Yeah.
+Speaker B: So just take the big one. Okay. Hello? Hello? Hello? Hello? I can't hear you no more.
+Speaker A: Hello, are you there? Can you hear me? Amaka?
+Speaker B: Hello? Yeah, I couldn't hear you. What happened?
+Speaker A: I think there is some technical error. That's why even I was not able to hear you. Now. It's audible now.
+Speaker B: Yes, audible, yeah.
+Speaker A: So have you got my email or not? I had already sent you the email for the same, for the quotation for eight.
+Speaker B: And let me check.
+Speaker A: Okay.
+Speaker B: I haven't got it. I haven't gotten the email yet.
+Speaker A: Please check your junk and some folders now. You know, sometimes it sucks and it doesn't. So might be.
+Speaker B: So you want me to send from my junk? No, it's not in the junk email.
+Speaker A: So you have not received you any email from my side.
+Speaker B: Can you. Can you just read back? Okay, I just saw it now. I just saw. I just thought. Okay, so if your job completes within 1 hour, which is minimum, if your job completes, say, 2.5 hours, it just takes 4 hours. It just takes one. And please add this to the total. Stairs. I pick up stairs. A drop off. There are stairs. I told you there's stairs.
+Speaker A: Okay. Yeah.
+Speaker B: I'll be to this front.
+Speaker A: Yeah. Hello?
+Speaker B: No, no. Hello? Don't worry, don't worry, don't worry. We'll just bring everything down. Wait, you said. You said they can take out the beds, right? From the rooms?
+Speaker A: Yes.
+Speaker B: Okay, so, yeah, the rooms. The rooms. The way to the rooms are stairs. So they're stairs. It's a two story.
+Speaker A: No worries. We have one slider still.
+Speaker B: Yeah, two slider stairs. We have two. Two.
+Speaker A: So we consider, you know, for eight to 15 steps as one slider stair. So do you have any idea, like, how many steps will be there?
+Speaker B: Okay. 1234-5678 910. So this is one flight because this 115. And then there's another flight up, which is another 15. That's two flights.
+Speaker A: Okay. Like we have two flights to go upstair, right?
+Speaker B: Yes.
+Speaker A: Okay. So look, we have a stair charges as well, right? So that's why even I had already sent you everything in writing. Right. So we have this chair charges. So you can add only $60, like for two flight or stairs in. It's a single time charge. No matter how many times mover will go up, down. Only one time charge. And yes, it's a $60 only because, you know, this amount directly goes to our movers to appreciate the hard work.
+Speaker B: That's okay. If they don't, that's okay. We'll bring it back down by ourselves so they can just pick it at the door. Does the work. They came.
+Speaker A: Yeah, that's not an issue then. Uh huh. Then there will be no extra charge, you know, and even this month, what if.
+Speaker B: What if it was one flight of stairs? Is there a charge for one flight?
+Speaker A: Yeah. Yeah. For one flight it will be $30 only three zero. Thirty.
+Speaker B: Thirty dollars?
+Speaker A: Yeah, $30 only one time charge for $30 for one flight of stairs only. Okay. And yes, for dismantling and assembling. There will be no extra cost to lose up the bed and all to, you know, to dismantle the bed. There will be no extra charge for that.
+Speaker B: So if they dismantle the bed, would they fix it in the other house in the next.
+Speaker A: Yes. Yes.
+Speaker B: Okay. Okay.
+Speaker A: Yeah. So how did you decide it? Hunting for the.
+Speaker B: Yeah. Is it okay if I call you? I'll call you back tomorrow. I'll just talk with my people. I'll call you back tomorrow.
+Speaker A: Okay, no worries. Take your time.
+Speaker B: Thank you.
+Speaker A: Thank you so much for your time. Have a good day.
+Speaker B: Bye.
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'organization',
+    text: 'CBD movers',
+    start: 614,
+    end: 1734
+  },
+  { entity_type: 'person_name', text: 'Mari', start: 2350, end: 2710 },
+  { entity_type: 'person_name', text: 'Amaka', start: 6934, end: 7646 },
+  { entity_type: 'duration', text: 'hour', start: 15006, end: 15610 },
+  {
+    entity_type: 'date',
+    text: '24th of this month',
+    start: 29624,
+    end: 31820
+  },
+  {
+    entity_type: 'date',
+    text: '24Th of this month',
+    start: 32960,
+    end: 34936
+  },
+  { entity_type: 'date', text: '24', start: 38024, end: 38656 },
+  {
+    entity_type: 'date',
+    text: '24 September',
+    start: 38728,
+    end: 39824
+  },
+  { entity_type: 'location', text: '2617', start: 58684, end: 60200 },
+  {
+    entity_type: 'location',
+    text: '2615-2615',
+    start: 83790,
+    end: 88406
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Lawson',
+    start: 94582,
+    end: 95330
+  },
+  {
+    entity_type: 'location',
+    text: 'Stradnum',
+    start: 99310,
+    end: 100446
+  },
+  {
+    entity_type: 'location',
+    text: 'Stradnan',
+    start: 100598,
+    end: 101650
+  },
+  {
+    entity_type: 'gender_sexuality',
+    text: 'queer',
+    start: 194132,
+    end: 194396
+  },
+  {
+    entity_type: 'occupation',
+    text: 'professional movers',
+    start: 320224,
+    end: 321656
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$150',
+    start: 353244,
+    end: 355396
+  },
+  {
+    entity_type: 'money_amount',
+    text: '150',
+    start: 356124,
+    end: 357398
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$75',
+    start: 367442,
+    end: 368738
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 375426,
+    end: 375930
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 378802,
+    end: 379250
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 382058,
+    end: 382706
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 385692,
+    end: 386324
+  },
+  {
+    entity_type: 'occupation',
+    text: 'mover',
+    start: 394068,
+    end: 394468
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$150',
+    start: 415300,
+    end: 416812
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$75',
+    start: 423684,
+    end: 425004
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$75',
+    start: 429852,
+    end: 430724
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$75',
+    start: 432980,
+    end: 434364
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$75',
+    start: 451064,
+    end: 452500
+  },
+  {
+    entity_type: 'duration',
+    text: '25 to 30 minutes',
+    start: 462704,
+    end: 465016
+  },
+  {
+    entity_type: 'duration',
+    text: '25 to 30 minutes',
+    start: 465088,
+    end: 466496
+  },
+  {
+    entity_type: 'duration',
+    text: '13 minutes',
+    start: 477858,
+    end: 478722
+  },
+  {
+    entity_type: 'duration',
+    text: '15 minutes',
+    start: 494050,
+    end: 494746
+  },
+  { entity_type: 'time', text: '1315', start: 495554, end: 496314 },
+  {
+    entity_type: 'duration',
+    text: '13 to 15 minutes',
+    start: 496690,
+    end: 498190
+  },
+  {
+    entity_type: 'duration',
+    text: '15 minutes',
+    start: 499010,
+    end: 499706
+  },
+  {
+    entity_type: 'duration',
+    text: '15 minutes',
+    start: 504954,
+    end: 505690
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 508882,
+    end: 509850
+  },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 511578,
+    end: 512026
+  },
+  {
+    entity_type: 'duration',
+    text: '3 hours',
+    start: 514474,
+    end: 515390
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 517850,
+    end: 518546
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 519570,
+    end: 520162
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 522490,
+    end: 523274
+  },
+  {
+    entity_type: 'duration',
+    text: 'four hour',
+    start: 525570,
+    end: 526202
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'four',
+    start: 526818,
+    end: 527082
+  },
+  {
+    entity_type: 'money_amount',
+    text: '150',
+    start: 527442,
+    end: 528310
+  },
+  {
+    entity_type: 'money_amount',
+    text: '600',
+    start: 529548,
+    end: 530308
+  },
+  {
+    entity_type: 'money_amount',
+    text: '75',
+    start: 531044,
+    end: 531980
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 533660,
+    end: 534204
+  },
+  {
+    entity_type: 'money_amount',
+    text: '675',
+    start: 534788,
+    end: 536120
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$75',
+    start: 539740,
+    end: 540460
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 547828,
+    end: 548196
+  },
+  {
+    entity_type: 'organization',
+    text: 'depot',
+    start: 553140,
+    end: 553452
+  },
+  {
+    entity_type: 'organization',
+    text: 'depot',
+    start: 553636,
+    end: 554258
+  },
+  {
+    entity_type: 'organization',
+    text: 'depot',
+    start: 555878,
+    end: 556142
+  },
+  {
+    entity_type: 'organization',
+    text: 'depot',
+    start: 556262,
+    end: 556526
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Maddie',
+    start: 592440,
+    end: 593220
+  },
+  {
+    entity_type: 'email_address',
+    text: 'a for apple',
+    start: 626460,
+    end: 628280
+  },
+  {
+    entity_type: 'email_address',
+    text: 'M for mango',
+    start: 629780,
+    end: 631240
+  },
+  {
+    entity_type: 'email_address',
+    text: 'A for apple, k for key',
+    start: 633460,
+    end: 638680
+  },
+  {
+    entity_type: 'email_address',
+    text: 'A for apple, n for nose',
+    start: 641000,
+    end: 646180
+  },
+  {
+    entity_type: 'email_address',
+    text: 'W for water',
+    start: 648920,
+    end: 650380
+  },
+  {
+    entity_type: 'email_address',
+    text: 'A for apple',
+    start: 652880,
+    end: 654220
+  },
+  {
+    entity_type: 'email_address',
+    text: 'F for food',
+    start: 656880,
+    end: 658340
+  },
+  {
+    entity_type: 'email_address',
+    text: 'O for orange. R for rat. Nine, eight',
+    start: 662000,
+    end: 673106
+  },
+  {
+    entity_type: 'email_address',
+    text: 'nine and 8@gmail.com',
+    start: 673690,
+    end: 678498
+  },
+  {
+    entity_type: 'email_address',
+    text: 'amaka 1498@gmail.com',
+    start: 679082,
+    end: 684510
+  },
+  {
+    entity_type: 'email_address',
+    text: 'a for alpha, m for Mike, a for alpha, k for king, a for alpha, n for November',
+    start: 691384,
+    end: 701976
+  },
+  {
+    entity_type: 'email_address',
+    text: 'W for whiskey, a for alpha, f for five, o for Oscar, r for Romeo, number 90 8@gmail.com',
+    start: 702168,
+    end: 714960
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amaka',
+    start: 718332,
+    end: 718844
+  },
+  {
+    entity_type: 'duration',
+    text: '15 minutes',
+    start: 733172,
+    end: 733980
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$120',
+    start: 778294,
+    end: 778870
+  },
+  {
+    entity_type: 'duration',
+    text: 'half an hour',
+    start: 781310,
+    end: 781790
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 782662,
+    end: 783278
+  },
+  {
+    entity_type: 'person_name',
+    text: 'Amaka',
+    start: 1058664,
+    end: 1059500
+  },
+  { entity_type: 'time', text: 'eight', start: 1087488, end: 1087680 },
+  {
+    entity_type: 'duration',
+    text: '1 hour',
+    start: 1158832,
+    end: 1159488
+  },
+  {
+    entity_type: 'duration',
+    text: '2.5 hours',
+    start: 1165112,
+    end: 1166620
+  },
+  {
+    entity_type: 'duration',
+    text: '4 hours',
+    start: 1168480,
+    end: 1169420
+  },
+  {
+    entity_type: 'duration',
+    text: 'one',
+    start: 1171728,
+    end: 1171896
+  },
+  {
+    entity_type: 'money_amount',
+    text: '115',
+    start: 1261606,
+    end: 1262206
+  },
+  {
+    entity_type: 'money_amount',
+    text: '15',
+    start: 1264934,
+    end: 1265318
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 1286134,
+    end: 1287158
+  },
+  {
+    entity_type: 'occupation',
+    text: 'mover',
+    start: 1292934,
+    end: 1293326
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$60',
+    start: 1298286,
+    end: 1298878
+  },
+  {
+    entity_type: 'occupation',
+    text: 'movers',
+    start: 1301318,
+    end: 1301894
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$30',
+    start: 1325798,
+    end: 1326318
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'three zero',
+    start: 1326662,
+    end: 1327270
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'Thirty',
+    start: 1327350,
+    end: 1327970
+  },
+  {
+    entity_type: 'money_amount',
+    text: 'Thirty dollars',
+    start: 1329270,
+    end: 1330490
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$30',
+    start: 1331638,
+    end: 1332270
+  },
+  {
+    entity_type: 'money_amount',
+    text: '$30',
+    start: 1333766,
+    end: 1334646
+  }
+]
+
+-ID of RECORDING:----------------
+
+185543_61421596291_14539_121044
+
+-Utterances:----------------
+
+Speaker A: हेलो तो बता 2 डिलीट कर पैकिंग मटर रिसीट शेयर कर डिलीट किया ओके तो पैकिंग मे गते लेंगे सिर हांजी पैकिंग मे से लेंगे नाइन सेप्तम्बर की थी वो जब सर उसकी पर्ची नहीं दी, 65 रुपए वाली का हंजीहाँजीहँजी बिल्कुल जी डाली हुए सर पैसे डाल लीजिए डाली सिर ग्रुप में देखो, उसी दिन डाल लीजिये, क्या है उसी दिन से साथ साथ डाल दीजे, उसके साथी कर दी जी अटैच नहीं उसकी पेमेंट डालते है कोई नही दुबारा पढ़िए न तेरे फ़ोन में दोबारा डाल देंगे, सर ठीक है, डाल देंगे सर कल की जॉब डाल दी, कल की जॉब शायद आएगी आपको शायद अरे वो बात होगी मेरी सी टी थ्री वाली जॉब डालोगे आया था हाँ हाँ हमारी बात होगी, हमने कहा बात करा 21 बार बात तो करा 2 को लंच बनाने लंच करने लंच बनाने गए हैं नहींनहीं कोल पर क्या खाया बता कर बताओ सर का ऑडर कर ना है नहीं नहीं नहीं वो मै भी करेंगे जिस केवल अच्छे नहीं लगते अरे नहीं अभी जो साइन हो चुकी है और ये जो है इसमें ठीक है ठीक है कितने बजे इधर चलो ठीक है सर छोटे ट्रक जब दाल 2 छोटे ट्रक चलायेंगे तो टी थ्री ले जायेंगे, छोटा लेके जायेंगे जॉब टीटू डाल 2 जब टी टू पे चाहिए, बस ठीक है वो टी टू पे आ जाएगी। यह हो गया हो, हो गया है कर बात करना है। हेलो हेलो हेलो क्या लेकर हो बढ़िया बढ़िया नही रे रे भी मैसेज समझ ही आपको मैसेज भी करा था। हाँ मैंने अभी देखा है अभी ठीक है मैंने आपके नंबर पर फ़ोन किया तो आप ने उठाया भी नहीं सिर नहीं नहीं वाट्स कॉल की थी कभी करना पड़ जाए तो सिस्टम सिस्टम होता हमारा लोगो के पास अरे नहीं रिप्लाई तो कर सकते हैं। से से रिप्लाई करते तो आप से रिप्लाई तो कर सकते से मैसेज को नहीं अगर मैसेज हो तो उसे उसके प्लान ओके से बात करें तो कैसे बात करे। फिर जब गरते सिर अगर ओके ओके फिर वो क्या करते है सर उसको जॉब को ही सर स्टेर वगैरह की मत डालना सर भी डाल, क्या कोल उट की डाल से कोल job to call ठीक है सर कल आउट कीजयेगा सर कोई कल ट्रक बंद किया चाहिए बताओ मेरे को छोटा ट्रक कौन कौन सी छोटा ट्रक में 1 उठा ले जाऊंगा, कौन सा ट्रक छोटा ट्रक बताओ और कोई चला आपका डी फाइव भी चल रहा है अच्छा और एट नहीं चल रहा, नहीं चल रहा है और कौन सा है सर रहा है, चल रहा है उसका भाई हमारा वो पूछ कौन बंद है बता सेवन थ्री हा टीथर for t t t फोर्टी वन अच्छा चलो कोई नही सर फिर आप से बात करने कि बात करूँगा। मैं कैपरा हूँ जॉब ग्रुप वाले नंबर से कर लो को लो देखो वैसे जो डिस्पैच नंबर का सर नहीं डिस्ट्रैचवाले तो कर लेंगे। वैसे आपको करनी है तो क्या कर रहे हो? पिछले शनिबार प्लीज कॉल मी नोरा भी तक कॉल नहीं प्लीज़ वो बताओ करवा देते हैं। हम तो समूल बस 2 दिन के साथ है ना है सर जी चलो कोई नही सर ठीक है।
+
+-Entity Detection :----------------
+
+[
+  {
+    entity_type: 'date_interval',
+    text: 'सेप्तम्बर',
+    start: 33820,
+    end: 34240
+  },
+  {
+    entity_type: 'money_amount',
+    text: '65 रुपए',
+    start: 47460,
+    end: 47880
+  },
+  {
+    entity_type: 'vehicle_id',
+    text: 'थ्री हा टीथर for t t t फोर्टी वन',
+    start: 397440,
+    end: 416160
+  },
+  {
+    entity_type: 'organization',
+    text: 'जॉब ग्रुप',
+    start: 430550,
+    end: 430910
+  },
+  {
+    entity_type: 'occupation',
+    text: 'डिस्ट्रैचवाले',
+    start: 444240,
+    end: 444660
+  },
+  {
+    entity_type: 'organization',
+    text: 'नोरा',
+    start: 456480,
+    end: 456660
+  },
+  {
+    entity_type: 'duration',
+    text: '2 दिन',
+    start: 463950,
+    end: 464170
+  }
+]
